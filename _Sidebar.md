@@ -1,5 +1,5 @@
 <ul>
-  <li>[Home]: https://github.com/SCCapstone/Bootymeat/wiki
+  <li>[[Home | Home]]
     <ul>
       <li>Project/Team Logistics</li>
         <ul>
