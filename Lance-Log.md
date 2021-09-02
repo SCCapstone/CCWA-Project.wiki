@@ -1,0 +1,1 @@
+Week of 9/5: made personal log, went to group meeting and brainstormed project ideas
