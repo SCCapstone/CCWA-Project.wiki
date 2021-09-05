@@ -1,5 +1,3 @@
-Start of my personal log
-
 Week of  September 5: 
 - I attended our first team meeting virtually due to a possible COVID contact. I've since tested negative, but this prevented me from contributing significantly in our first meeting. In future weeks I will be attending everything in person and contributing more.
 - During the meeting, I provided some information on the Passport Parking API. I also talked about my experience with web application development as we were discussing ideas for our project
