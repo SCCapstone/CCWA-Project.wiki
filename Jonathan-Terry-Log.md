@@ -1,3 +1,4 @@
 Start of my personal log
 
-Week of  September 5: Had first team meeting and decided on pursuing a procedurally generated roguelike game for our idea
+Week of  September 5: 
+- I attended our first team meeting where we decided to pursue a procedurally generated roguelike game. 
