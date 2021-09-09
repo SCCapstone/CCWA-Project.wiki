@@ -14,11 +14,5 @@ Daniel is a 20 year old college gamer student who is always playing whatever is 
 He is looking for a game that will meet his competitive taste. Daniel likes to play games that are challenging as a way to improve his problem-solving skills. 
 GOALS: Play a new challenging game to test himself
 
-## Stories
-
-### As Daniel Williams I want a way to track my gameplay so I can compare my times to my friends.
-### As Daniel Williams I want a lot of items and character types so I can try different strategies and play styles.
-### As Daniel Williams, I want a challenging gameplay experience so that I can continue to improve my gaming skills.
-
 
 
