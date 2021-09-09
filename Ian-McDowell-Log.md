@@ -1,3 +1,9 @@
+## 5 - 11 Sept
+* I suggested we flesh out the technical aspects of the project so that we have all can work on a significant portion of the code.
+* I fixed the milestones page, adding the Form Teams and Source Control milestone and fixed the due date of the Proof of Concept Milestone
+* I uploaded the images for the personas and made the page for User Stories and Reggie Pern
+
+
 ## 29 Aug - 4 Sept
 * I set up the group chat for our team in Discord.
 * I organized the time and place for the group meeting.
