@@ -1,10 +1,15 @@
 <ul>
   <li>[[Home | Home]]
     <ul>
+      <li>Personas and User Stories</li>
+        <ul>[[Reggie Pern | Reggie Pern]]</ul>
+        <ul>[[Daniel Williams | Daniel Williams]]</ul>
+        <ul>[[Jessica Stacey | Jessica Stacey]]</ul>
+        <ul>[[User Stories | User Stories]]</ul>
       <li>Project/Team Logistics</li>
         <ul>
-          <li>[[Project Description| Project Description]]</li>
-          <li>[[Team Organization| Team Organization]]</li>
+          <li>[[Project Description | Project Description]]</li>
+          <li>[[Team Organization | Team Organization]]</li>
         </ul>
       <li>Logs</li>
         <ul>
