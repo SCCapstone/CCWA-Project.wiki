@@ -1,0 +1,12 @@
+Age: 20
+
+Occupation: Twitch Streamer
+
+Income: $10,000
+
+Education: Junior In College
+
+Daniel is a 20 year old college gamer student who is always playing whatever is popular and his favorite twitch streamers are playing. Daniel is always looking to play the next best game, but doesn’t shy away from indie titles. Daniel is a competitive gamer and loves a good challenge in his gameplay experience. 
+He is looking for a game that will meet his competitive taste. Daniel likes to play games that are challenging as a way to improve his problem-solving skills. 
+GOALS: Play a new challenging game to test himself
+
