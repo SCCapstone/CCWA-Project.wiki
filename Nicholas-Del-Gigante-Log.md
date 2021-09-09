@@ -1,3 +1,7 @@
 Sept 1, 2021
 
 We met for the first time and got introduced to each other. Established a weekly meeting time of 8:45 pm to 10:30 pm on Wednesday. Together we decided to do a procedural generated 2D video game, by voting on a set decision. I brought up two of the six decisions that we picked from.
+
+Sept 8, 2021
+
+We completed both the user stories and the personas. I contributed primarily to the persona of Reggie Pern and making his story fleshed out and unique from the others. It is important for the game to be accessible to people who haven't played games that way we can usher new players to play our game. Two of the user stories for Reggie Pern were spearheaded by me. At the beginning of the meeting we discussed the challenges we faced making a game and how we can implement code as the primary focus rather than art, design, etc. We came up with many principles, I brought up the idea to of the enemy intelligence and the path making of the procedural generation to make sure each level is able to be complete. 
