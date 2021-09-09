@@ -1,3 +1,5 @@
+![Jessica Stacey](https://user-images.githubusercontent.com/43766491/132609278-998be0f6-5be4-4e80-8c50-ff4db243187d.jpg)
+
 Age: 13
 
 Occupation: Student
