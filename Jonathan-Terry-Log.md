@@ -2,6 +2,7 @@ Week of September 12:
 - I created 3 user stories, one for each of our 3 personas.
 - I created one of our 3 personas, Daniel Williams
 - I came up with the idea to add an inventory system to our game
+- I created the wiki page for Daniel Williams' Persona and User Stories
 
 Week of  September 5: 
 - I attended our first team meeting virtually due to a possible COVID contact. I've since tested negative, but this prevented me from contributing significantly in our first meeting. In future weeks I will be attending everything in person and contributing more.
