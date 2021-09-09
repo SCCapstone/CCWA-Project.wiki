@@ -2,8 +2,9 @@ This is the first day of our development journey.
 
 September 8, 2021
 Our second meeting began with a quick review of our performance of last weeks' tasks. After assessing the grade we earned, we had a quick meeting to decide if we were positive that we wanted to continue with the development of a rouge-like game, since we wanted to be sure that we would all have enough features for all of us to code. After coming to the conclusion that we should be able to come up with enough features that would focus heavily on the coding side of a game such as inventory management, difficulty modes, local co-op, different power-ups, and other ideas as they come along, we got to work planning out our personas and their stories. Our interested clients are a middle aged man who wants to reconnect with his sons, a young middle schooler interested in video gaming via her older brother and gaming club, and a college twitch streamer. After coming up with the stories and personas on a google slide together, we began moving them over to our github. I was responsible for:
-* Transferring Jessica's information over.
-* Filling in the information for the stories page.
+* Filling in most of Jessica's stories, and all of her persona.
+* Transferring Jessica's information over to the wiki.
+* Filling in the information for everyone on the stories page.
 * Editing the information in the stories page.
 
 September 1, 2021
