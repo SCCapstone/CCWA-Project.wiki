@@ -1,1 +1,2 @@
-Week of 9/5: made personal log, went to group meeting and brainstormed project ideas
+Week ending 9/12: wrote 4 of the personal stories for the personas milestone. attended meeting. found a game in the genre online and played for a little to familiarize myself more with rougelike games. 
+Week ending 9/5: made personal log, went to group meeting and brainstormed project ideas
