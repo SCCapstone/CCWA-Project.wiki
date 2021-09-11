@@ -1,7 +1,5 @@
 ![Daniel Williams](https://user-images.githubusercontent.com/43766491/132609513-d9debc9b-b590-450f-b641-d9be117a65d6.jpg)
 
-## Persona
-
 Age: 20
 
 Occupation: Twitch Streamer
