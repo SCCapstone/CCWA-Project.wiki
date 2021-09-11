@@ -3,8 +3,8 @@
     <ul>
       <li>Personas and User Stories</li>
         <ul>[[Reggie Pern | Reggie Pern]]</ul>
-        <ul>[[Daniel Williams | Daniel Williams]]</ul>
         <ul>[[Jessica Stacey | Jessica Stacey]]</ul>
+        <ul>[[Daniel Williams | Daniel Williams]]</ul>
         <ul>[[User Stories | User Stories]]</ul>
       <li>Project/Team Logistics</li>
         <ul>
