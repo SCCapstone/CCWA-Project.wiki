@@ -1,9 +1,20 @@
 Our Capstone project is to make a 2D roguelike game for Windows in the Unity game engine.
 
 High-level Goals:
-* Procedural Generation with enough variety to stay interesting
-* Balanced Difficulty
-* Keyboard-based movement
-* Challenge Modes
-* Achievements
+* Robust Tutorial
+* Balanced Difficulty Scaling
 * A set amount of floors prior to the end boss
+* Multiple Modes
+  * Speedrun Mode
+  * Hard Mode
+  * Local Co-op Mode
+* Varying Character Mechanics
+  * Character Archetypes
+  * Stealth Mechanics
+  * Power-up mechanics
+* Keyboard-based movement
+* Procedural Generation with enough variety to stay interesting
+  * Pathfinding used for map generation
+* Achievements
+
+
