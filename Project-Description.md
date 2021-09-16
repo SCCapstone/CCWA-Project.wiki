@@ -1,4 +1,4 @@
-Our Capstone project is to make a 2D roguelike game for Windows in the Unity game engine.
+Our Capstone project is to make a 2D roguelike game for Windows in the Unity game engine. It will be compiled into a standalone executable.
 
 High-level Goals:
 * Robust Tutorial
@@ -17,4 +17,9 @@ High-level Goals:
   * Pathfinding used for map generation
 * Achievements
 
+## Technologies
+* Framework: Unity
+* Language: C#
+* APIs: Unity Scripting API
+* IDE: Visual Studio Code
 
