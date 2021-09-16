@@ -1,3 +1,18 @@
+## 12 - 18 Sept
+* I drew the sketches for the following screens:
+  * Main Menu
+  * Settings
+  * New Run Setup
+* I updated the Project Description page with a list of Technologies
+* We discussed some finer aspects of the game while creating the screens
+  * Max 3 Save Files
+  * 3 Character Types
+    * Warrior
+    * Mage
+    * Ranger
+  * Health is Heart-based (individual units rather than a bar)
+  * An energy bar will be used for class-based special moves
+
 ## 5 - 11 Sept
 * I suggested we flesh out the technical aspects of the project so that we have all can work on a significant portion of the code.
 * I fixed the milestones page, adding the Form Teams and Source Control milestone and fixed the due date of the Proof of Concept Milestone
