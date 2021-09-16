@@ -1,5 +1,15 @@
 This is the first day of our development journey. 
 
+_**September 15, 2021**_
+_*******_
+
+We began our third meeting by coming together to think of the different user screens we would need to make for our game. We brainstormed some basic ideas that our game would need such as: A main menu screen, pause screen, options screen, file select screen, main gameplay screen, and achievements screen. We decided to prototype the screens by first drawing them on a whiteboard and taking pictures of them so that we could have a reference for when we make them officially. I was responsible for drawing the layouts of:
+* the file select screen 
+* pause screen
+* main gameplay screen
+* achievements screen
+Afterwards, we decided to think about which mock-up site we would use to make our beta designs officially before we parted for the night. So far, we have decided to go with Balsamiq Cloud.
+
 _**September 8, 2021**_
 _*******_
 
