@@ -8,6 +8,6 @@ We completed both the user stories and the personas. I contributed primarily to 
 
 Sept 15, 2021
 
-We worked on designing the screens. I helped by adding information from playing other rogue-like games previously. I brought up various opinions on how these screens should be laid out.
+We worked on designing the screens. I was unable to make it to the in person meeting due to weather, but I teleconferenced into the meeting. I helped by adding information from playing other rogue-like games previously. I brought up various opinions on how these screens should be laid out.
 
 
