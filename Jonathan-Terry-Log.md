@@ -1,3 +1,6 @@
+Week of September 19:
+- I came up with an idea to procedurally generate rooms during our meeting.
+
 Week of September 12:
 - I created 3 user stories, one for each of our 3 personas.
 - I created one of our 3 personas, Daniel Williams
