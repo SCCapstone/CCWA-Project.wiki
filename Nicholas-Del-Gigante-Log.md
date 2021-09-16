@@ -5,3 +5,9 @@ We met for the first time and got introduced to each other. Established a weekly
 Sept 8, 2021
 
 We completed both the user stories and the personas. I contributed primarily to the persona of Reggie Pern and making his story fleshed out and unique from the others. It is important for the game to be accessible to people who haven't played games that way we can usher new players to play our game. Two of the user stories for Reggie Pern were spearheaded by me. At the beginning of the meeting we discussed the challenges we faced making a game and how we can implement code as the primary focus rather than art, design, etc. We came up with many principles, I brought up the idea to of the enemy intelligence and the path making of the procedural generation to make sure each level is able to be complete. 
+
+Sept 15, 2021
+
+We worked on designing the screens. I helped by adding information from playing other rogue-like games previously. I brought up various opinions on how these screens should be laid out.
+
+
