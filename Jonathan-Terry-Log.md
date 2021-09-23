@@ -1,7 +1,6 @@
 Week of September 26:
 - I created the designs for all ending screens of our game in Balsamiq.
 - I wrote a textual description for each screen I created.
-- I created the Wiki pages for the screens I created.
 
 Week of September 19:
 - I came up with an idea to procedurally generate rooms during our meeting.
