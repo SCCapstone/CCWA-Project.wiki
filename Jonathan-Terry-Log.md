@@ -4,7 +4,6 @@ Week of September 26:
 
 Week of September 19:
 - I came up with an idea to procedurally generate rooms during our meeting.
-- I wrote the descriptions for each screen I created to put into their respective wiki pages
 
 Week of September 12:
 - I created 3 user stories, one for each of our 3 personas.
