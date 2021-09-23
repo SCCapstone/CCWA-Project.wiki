@@ -1,3 +1,6 @@
+Week of September 26:
+- I created the designs for both ending screens of our game in Balsamiq
+
 Week of September 19:
 - I came up with an idea to procedurally generate rooms during our meeting.
 
