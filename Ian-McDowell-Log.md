@@ -1,3 +1,7 @@
+## 20 - 24 Sept
+* I set up the GitHub Wiki with all the Design pages and links
+* I made the designs for the Main Menu and Achievements screens in balsamiq
+
 ## 12 - 18 Sept
 * I drew the sketches for the following screens:
   * Main Menu
