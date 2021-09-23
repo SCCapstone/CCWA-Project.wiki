@@ -1,15 +1,15 @@
 This page allows you to navigate to any of the designs for the main screens of our game!
 
 * [Main Menu](https://github.com/SCCapstone/Bootymeat/wiki/Main-Menu)
-  * [Settings | Settings]
-  * [File Select | File Select]
-* [Tutorial | Tutorial]
-* [New Run Setup | New Run Setup]
+  * [Settings](https://github.com/SCCapstone/Bootymeat/wiki/Settings)
+  * [File Select](https://github.com/SCCapstone/Bootymeat/wiki/File-Select)
+* [Tutorial](https://github.com/SCCapstone/Bootymeat/wiki/Tutorial)
+* [New Run Setup](https://github.com/SCCapstone/Bootymeat/wiki/New-Run-Setup)
 * In-Game Screens
-  * [Game GUI | Game GUI]
-  * [Pause Screen | Pause Screen]
+  * [Game GUI](https://github.com/SCCapstone/Bootymeat/wiki/Game-GUI)
+  * [Pause Screen](https://github.com/SCCapstone/Bootymeat/wiki/Pause-Screen)
 * Ending Screens
-  * [Victory Screen | Victory Screen]
-  * [Failure Screen | Failure Screen]
-  * [Credits | Credits]
-* [Achievements | Achievements]
+  * [Victory Screen](https://github.com/SCCapstone/Bootymeat/wiki/Victory-Screen)
+  * [Failure Screen](https://github.com/SCCapstone/Bootymeat/wiki/Failure-Screen)
+  * [Credits](https://github.com/SCCapstone/Bootymeat/wiki/Credits)
+* [Achievements](https://github.com/SCCapstone/Bootymeat/wiki/Achievements)
