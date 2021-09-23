@@ -1,4 +1,7 @@
-This is the first day of our development journey. 
+_**September 22, 2021**_
+_*******_
+
+Today we met to finish up the work that we started last Wednesday. I was responsible for making the layouts for the settings page and the various versions of the game guis. We also decided on a color palette for our game and a theme of it. We're deciding to make the setting of the game medieval, so we have a lot browns and earthy colors. We started to run out of time during our meeting, so we all agreed to finish up the coloring of the slides that we worked on before the due date this coming Sunday. I plan to color mine in at some point tomorrow.
 
 _**September 15, 2021**_
 _*******_
@@ -21,6 +24,6 @@ Our second meeting began with a quick review of our performance of last weeks' t
 
 _**September 1, 2021**_
 _*******_
-
+This is the first day of our development journey. 
 Today we met for the first time to discuss potential ideas for our capstone project and hit the other basic requirements that we need. We've all gathered each other's contact info, and have settled that our team will meet weekly every Wednesday from 8:45 PM to 10:30 PM. I suggested that we make a raspberry pi application thing that would tell how busy an area on campus would be. I also suggested that we make a discord bot that would generate maps for dnd gaming. After much consideration, we have decided to go forth with out capstone project being a rouge-like 2D game that we make using unity. The game will be procedurally generated. 
 
