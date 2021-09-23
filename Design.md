@@ -1,6 +1,6 @@
 This page allows you to navigate to any of the designs for the main screens of our game!
 
-* [Main Menu | Main Menu]
+* [Main Menu](https://github.com/SCCapstone/Bootymeat/wiki/Main-Menu)
   * [Settings | Settings]
   * [File Select | File Select]
 * [Tutorial | Tutorial]
