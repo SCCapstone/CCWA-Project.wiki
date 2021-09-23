@@ -10,4 +10,8 @@ Sept 15, 2021
 
 We worked on designing the screens. I was unable to make it to the in person meeting due to weather, but I teleconferenced into the meeting. I helped by adding information from playing other rogue-like games previously. I brought up various opinions on how these screens should be laid out.
 
+Sept 22, 2021
+
+Together we had a very productive meeting. We made the screens and designs for the GUI of our game. I worked on the screen for the Tutorial and the Character Selection screen. For the tutorial, I wanted to have the controls displayed in a intuitive way. For instance the movement keys are laid out in the arrow key pattern, and the separate buttons off to the side. We also worked together to decide on a color pallet. We decided on a medieval-esque color pallet. We are continuing to work on the wiki to have the screens on it.
+
 
