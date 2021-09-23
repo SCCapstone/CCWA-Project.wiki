@@ -11,6 +11,7 @@
           <li>[[Project Description | Project Description]]</li>
           <li>[[Team Organization | Team Organization]]</li>
         </ul>
+      <li>[[Design | Design]]</li>
       <li>Logs</li>
         <ul>
           <li>[[Nicholas Del Gigante Log | Nicholas Del Gigante Log]]</li>
