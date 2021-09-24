@@ -14,4 +14,8 @@ Sept 22, 2021
 
 Together we had a very productive meeting. We made the screens and designs for the GUI of our game. I worked on the screen for the Tutorial and the Character Selection screen. For the tutorial, I wanted to have the controls displayed in a intuitive way. For instance the movement keys are laid out in the arrow key pattern, and the separate buttons off to the side. We also worked together to decide on a color pallet. We decided on a medieval-esque color pallet. We are continuing to work on the wiki to have the screens on it.
 
+Sept 24, 2021
+
+I finished the wiki pages for both the tutorial and run setup screen. I included pictures along with links to the transition-able screens.
+
 
