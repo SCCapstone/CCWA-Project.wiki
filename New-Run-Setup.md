@@ -3,8 +3,6 @@
 Here the player will pick from the three characters to play through each "run" of the game. Here there are the 3 characters: Wizard, Warrior, and Thief. 
 
 Buttons & Destinations
-* Buttons corresponding to each character: Takes the player into the main game GUI for that particular character.
-https://github.com/SCCapstone/Bootymeat/wiki/Game-GUI-(One-Player,-No-Boss)
+* Buttons corresponding to each character: Takes the player into the main [game GUI](https://github.com/SCCapstone/Bootymeat/wiki/Game-GUI-(One-Player,-No-Boss)) for that particular character.
 
-* Curved Left Arrow Button ("Back" Button): Exits the new run setup to the file select screen.
-https://github.com/SCCapstone/Bootymeat/wiki/File-Select
+* Curved Left Arrow Button ("Back" Button): Exits the new run setup to the [file select screen](https://github.com/SCCapstone/Bootymeat/wiki/File-Select).
