@@ -4,6 +4,6 @@ This will be the screen that the player sees when the game is paused. It will sh
 
 Buttons & Destinations
 * the Tutorial button takes you to the [tutorial screen](https://github.com/SCCapstone/Bootymeat/wiki/Tutorial)
-* the Achievements button takes you to the [achievements](https://github.com/SCCapstone/Bootymeat/wiki/Achievements)
-* the Settings button takes you to the [settings](https://github.com/SCCapstone/Bootymeat/wiki/Settings)
+* the Achievements button takes you to the [achievements screen](https://github.com/SCCapstone/Bootymeat/wiki/Achievements)
+* the Settings button takes you to the [settings screen](https://github.com/SCCapstone/Bootymeat/wiki/Settings)
 * the Quit button takes you to the [main menu](https://github.com/SCCapstone/Bootymeat/wiki/Main-Menu)
