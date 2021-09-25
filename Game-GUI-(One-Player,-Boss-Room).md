@@ -1,6 +1,4 @@
-[Drawing of screen]
-[Text to explain what is going on on this screen]
+![](https://share.balsamiq.com/c/ahHcMatpyDf2vzVjopVR5.png)
 
-Buttons & Destinations
-* Button 1 [with link to screen]
-* Button 2 [with link to screen]
+This is the GUI that will be displayed while one player is in a room with a boss that they will have to fight. Their health and energy will be displayed in the top left, along with a list of status effects that will appear whenever they happen to be inflicted with them. The player's current time will be displayed at the top middle of the screen. Finally, the boss will have their health bar displayed at the bottom of the screen along with the boss's name.
+
