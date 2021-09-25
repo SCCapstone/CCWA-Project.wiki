@@ -1,3 +1,9 @@
+_**September 24, 2021**_
+_*******_
+
+Uploaded my slides to their wiki pages and filled in the detailed information. Specifically, I worked on the settings screen, and the four gameplay GUI screens.
+
+
 _**September 23, 2021**_
 _*******_
 
