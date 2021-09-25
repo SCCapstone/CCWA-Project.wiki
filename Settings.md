@@ -5,3 +5,5 @@ This is the screen of the settings menu. Here the user will be able to adjust th
 
 Buttons & Destinations
 * Back Arrow: [Pause Screen](https://github.com/SCCapstone/Bootymeat/wiki/Pause-Screen) or [Main Menu](https://github.com/SCCapstone/Bootymeat/wiki/Main-Menu)
+
+*How to Play: 
