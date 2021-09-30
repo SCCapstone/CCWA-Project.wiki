@@ -18,4 +18,8 @@ Sept 24, 2021
 
 I finished the wiki pages for both the tutorial and run setup screen. I included pictures along with links to the transition-able screens.
 
+Sept 29, 2021
+
+As a group we brainstormed requirements and produced 86 of them. We each worked equally in coming up with them. After we had our preliminary requirements we organized them into section to better flush out what we missed or repeated. We agreed to give a week so we can add additional requirements that may be thought of outside of our meeting. Next meeting we plan to rate the requirements in order of importance. 
+
 
