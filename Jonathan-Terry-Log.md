@@ -16,7 +16,9 @@ Week of September 12:
 - I created the wiki page for Daniel Williams' Persona
 - I added Daniel Williams' User Stories to the User Stories Wiki Page
 
-Week of  September 5: 
+Week of September 5: 
 - I attended our first team meeting virtually due to a possible COVID contact. I've since tested negative, but this prevented me from contributing significantly in our first meeting. In future weeks I will be attending everything in person and contributing more.
 - During the meeting, I provided some information on the Passport Parking API. I also talked about my experience with web application development as we were discussing ideas for our project
 - In the end, our team decided on creating a 2d procedurally generated game in Unity.
+
+A note about my log: When I say "Week of September 5th", I mean the week when Sunday, September 5th was the end of the week. So the actions in each log section occurred in the week before the date.
