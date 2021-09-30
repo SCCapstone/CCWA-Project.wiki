@@ -1,6 +1,10 @@
+## 27 Sept - 1 Oct
+* I helped brainstorm requirements at the meeting. Leading to a total of 86
+* I accepted the Github assignment to create the repo for the Research Milestone
+
 ## 20 - 24 Sept
 * I set up the GitHub Wiki with all the Design pages and links
-* I made the designs for the Main Menu and Achievements screens in balsamiq
+* I made the designs for the Main Menu and Achievements screens in balsamiq and the Github Wiki
 * I proofread the design pages and made minor changes to make them uniform with other design pages
 
 ## 12 - 18 Sept
