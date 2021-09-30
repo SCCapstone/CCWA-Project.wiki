@@ -1,3 +1,8 @@
+_**September 29, 2021**_
+_*******_
+
+Today we worked on brainstorming 86 requirements for our gaming project. We plan to organize and refine them more throughout the week for our next meeting.
+
 _**September 24, 2021**_
 _*******_
 
