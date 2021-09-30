@@ -1,3 +1,6 @@
+### Week ending in 8/3:
+Went to the group meeting on Wednesday and brainstormed requirements for our game. helped to move the requirements into a spreadsheet to organize them and come up with requirements that we had previously missed. Downloaded unity and began to look at tutorials to work towards completing the research milestone.
+
 ### Week ending in 9/26:
 Used the drawings from last week's meeting and balsamiq to create designs for the file select and pause screens during the group meeting. Created the wiki pages for pause and file select screens in the design wiki. 
 
