@@ -1,3 +1,7 @@
+Week of October 3rd:
+- I came up with 10-15 of our requirements.
+- I helped organize the requirements into a Google Sheet.
+
 Week of September 26:
 - I created the designs for all ending screens of our game in Balsamiq.
 - I wrote a textual description for each screen I created.
