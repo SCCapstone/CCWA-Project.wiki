@@ -1,9 +1,11 @@
 _**October 2, 2021**_
 _*******_
+
 Continued to work on my personal research in unity. Working with hitbox colliders today and importing assets.
 
 _**October 1, 2021**_
 _*******_
+
 Finally got my unity environment setup and working with my GitHub repo after working with it for a handful of hours. I had a bit of trouble getting the GitHub commits to work with the console in Visual Studio, so I am now using git bash to commit everything to my project.
 
 _**September 29, 2021**_
