@@ -1,3 +1,8 @@
+_**October 3, 2021**_
+_*******_
+
+Spent a bit of time tweaking with movement in VS code and also beginning work to transition between different scenes. Also did some research to attempt to add intellisense to the IDE. Nearly positive that the only way to get intellisense to work with visual studio code for C# unity projects is to just switch over to visual studio. 
+
 _**October 2, 2021**_
 _*******_
 
