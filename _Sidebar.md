@@ -16,7 +16,7 @@
         <ul>
           <li>[[Nicholas Del Gigante Log | Nicholas Del Gigante Log]]</li>
           <li>[[Lance Log | Lance Log]]</li>
-          <li>[[Miles Littlejohn Log | Miles' Littlejohn Log]]</li>
+          <li>[[Miles Littlejohn Log | Miles Littlejohn's Log]]</li>
           <li>[[Ian McDowell Log | Ian McDowell Log]]</li>
           <li>[[Jonathan Terry Log | Jonathan Terry Log]]</li>
         </ul>
