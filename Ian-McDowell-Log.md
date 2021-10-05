@@ -1,6 +1,15 @@
-## 27 Sept - 1 Oct
+## 3 - 9 Oct
+* Research Milestone
+  * I learned how to use colliders to modify the player character
+  * I learned how to make and use Prefabs
+  * I learned how to make proper wall colliders
+  * I made doors that take you from room to room, moving the camera.
+
+## 27 Sept - 2 Oct
 * I helped brainstorm requirements at the meeting. Leading to a total of 86
 * I accepted the Github assignment to create the [repo](https://github.com/SCCapstone/research-milestone-ianm24) for the Research Milestone
+  * I learned how to import assets from Unity Asset Store
+  * I created a player with a movement script
 
 ## 20 - 24 Sept
 * I set up the GitHub Wiki with all the Design pages and links
