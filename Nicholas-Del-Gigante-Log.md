@@ -22,4 +22,7 @@ Sept 29, 2021
 
 As a group we brainstormed requirements and produced 86 of them. We each worked equally in coming up with them. After we had our preliminary requirements we organized them into section to better flush out what we missed or repeated. We agreed to give a week so we can add additional requirements that may be thought of outside of our meeting. Next meeting we plan to rate the requirements in order of importance. 
 
+Oct 6, 2021
+As a group we had a discussion which I lead involving the requirements and how they rank compared to each other. It was a very efficient discussion. We then added the now ranked requirements to the wiki, making them more in-depth issues to track the enhancements for the proof of concept. Finally, we added issues to cover the technical requirements for the more back end issues. 
+
 
