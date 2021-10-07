@@ -1,3 +1,10 @@
+_**October 6, 2021**_
+_*******_
+
+Today I worked a bit more on my personal research milestone. I am currently implementing a main menu that will navigate to the play area that I spent time coding earlier. So far, I have gotten the buttons and screen layout completed.
+
+As for our group meeting today, we all continued to discuss our requirements for the project. We managed to finish drafting and ordering our requirements for the project. We have moved them into the github wiki and issues pages. I was primarily responsible for adding the file screen issues, and the Gameplay screen's issues to the wiki. 
+
 _**October 3, 2021**_
 _*******_
 
