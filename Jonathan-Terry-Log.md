@@ -1,6 +1,7 @@
 Week of October 10th:
 - I discussed with the group about the priority order of our requirements
 - I helped decide which requirements would be included in our PoC Milestone
+- I added all requirements for the Pause Screen to our Requirements Wiki
 
 Week of October 3rd:
 - I came up with 10-15 of our requirements.
