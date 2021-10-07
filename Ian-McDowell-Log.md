@@ -3,7 +3,16 @@
   * I learned how to use colliders to modify the player character
   * I learned how to make and use Prefabs
   * I learned how to make proper wall colliders
-  * I made doors that take you from room to room, moving the camera.
+  * I made doors that take you from room to room, moving the camera
+  * I made an enemy that moves back and forth (bouncing off walls) and restarts the player at the beginning if touched
+  * I created a locked door
+  * I created a key that can be used to unlock the locked door
+  * I made a main menu and win screen with buttons that load other scenes and quit the game
+  * I fixed the rooms for the correct camera size
+* Requirements Milestone
+  * We ordered the list of 95 requirements
+  * I moved the requirements into the GitHub Wiki page
+  * I created a large handful of the Requirements issues
 
 ## 27 Sept - 2 Oct
 * I helped brainstorm requirements at the meeting. Leading to a total of 86
