@@ -48,6 +48,16 @@ Our requirements are listed by category. Within those categories, the requiremen
   * 6.10 The user can view their in game time from the pause screen
   * 6.11 The user can view their current floor number in the pause screen
 * 7.0 Gameplay Screen
+  * 7.0.1 The user can experience a different floor layouts each runthrough . 
+  * 7.0.2 The user’s character can progress to a different floor after beating the floor’s boss
+  * 7.0.3 The user can see enemies' health
+  * 7.0.4 The user can see the boss’s health
+  * 7.0.5 The user can see the boss’s name
+  * 7.0.6 The user can view a map of the floor
+  * 7.0.7 The user can see the room layout on the minimap while playing
+  * 7.0.8 The user can see their run’s time while playing
+  * 7.0.9 The user can play local multiplayer
+  * 7.0.10 The user can play with online multiplayer
   * 7.1 Character Actions (Gameplay)
     * 7.1.1 The user can move their character freely with their set controls
     * 7.1.2 The user can move through different rooms
