@@ -3,7 +3,7 @@ Our requirements are listed by category. Within those categories, the requiremen
 * 1.0 Title Screen
   * 1.1 [Req 1.1]
 * 2.0 File Screen
-hi
+
 * 3.0 Settings Screen
 * 4.0 Tutorial Screen
 * 5.0 Achievements Screen
