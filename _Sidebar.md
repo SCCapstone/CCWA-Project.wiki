@@ -9,6 +9,7 @@
       <li>Project/Team Logistics</li>
         <ul>
           <li>[[Project Description | Project Description]]</li>
+          <li>[[Project Requirements | Requirements]]</li>
           <li>[[Team Organization | Team Organization]]</li>
         </ul>
       <li>[[Design | Design]]</li>
