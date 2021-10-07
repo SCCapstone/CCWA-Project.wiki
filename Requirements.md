@@ -5,8 +5,8 @@ Our requirements are listed by category. Within those categories, the requiremen
   * 1.2 The user can enter the file select screen from the title screen
   * 1.3 The user can enter the settings screen through the title screen
   * 1.4 The user can quit the game from the title screen
-  * 1.5 The user can view the credits
-* 2.0 [File Screen](https://github.com/SCCapstone/Bootymeat/wiki/File-Screen)
+  * 1.5 The user can view the [credits](https://github.com/SCCapstone/Bootymeat/wiki/Credits)
+* 2.0 [File Screen](https://github.com/SCCapstone/Bootymeat/wiki/File-Select)
   * 2.1 The user can create a game file
   * 2.2 The user can enter the tutorial after creating a new file
   * 2.3 The user can save a game file
@@ -18,19 +18,19 @@ Our requirements are listed by category. Within those categories, the requiremen
   * 2.9 The user can view their fastest run time for a file
   * 2.10 The user can track how many successful runs they have completed on a save file
   * 2.11 The user can view unlocked achievement icons from the file screen.
-* 3.0 [Settings Screen](https://github.com/SCCapstone/Bootymeat/wiki/Settings-Screen)
+* 3.0 [Settings Screen](https://github.com/SCCapstone/Bootymeat/wiki/Settings)
   * 3.1 The user can enter the tutorial screen
   * 3.2 The user can change their controls
   * 3.3 The user can reset their controls to the default values
   * 3.4 The user can change the difficulty of the game play
   * 3.5 The user can change the sound volume of the game
-* 4.0 [Tutorial Screen](https://github.com/SCCapstone/Bootymeat/wiki/Tutorial-Screen)
+* 4.0 [Tutorial Screen](https://github.com/SCCapstone/Bootymeat/wiki/Tutorial)
   * 4.1 The user can maneuver between different tutorial pages freely
   * 4.2 The user can receive information about the story, and the overall goal of the game 
   * 4.3 The user can learn what the controls are to operate their character while in-game
   * 4.4 The user can get information about their enemies in the tutorial
   * 4.5 The user can go back to a previous menu while on a menu, except for in-game
-* 5.0 [Achievements Screen](https://github.com/SCCapstone/Bootymeat/wiki/Achievements-Screen)
+* 5.0 [Achievements Screen](https://github.com/SCCapstone/Bootymeat/wiki/Achievements)
   * 5.1 The user can view achievements
   * 5.2 The user can read how to get an achievement
   * 5.3 The user can keep track of their unlocked achievements
@@ -47,16 +47,16 @@ Our requirements are listed by category. Within those categories, the requiremen
   * 6.9 The user can view their achievements from the pause screen
   * 6.10 The user can view their in game time from the pause screen
   * 6.11 The user can view their current floor number in the pause screen
-* 7.0 [Gameplay Screen](https://github.com/SCCapstone/Bootymeat/wiki/Gameplay-Screen)
+* 7.0 [Gameplay Screen](https://github.com/SCCapstone/Bootymeat/wiki/Game-GUI-(One-Player,-No-Boss))
   * 7.0.1 The user can experience a different floor layouts each runthrough . 
   * 7.0.2 The user’s character can progress to a different floor after beating the floor’s boss
   * 7.0.3 The user can see enemies' health
-  * 7.0.4 The user can see the boss’s health
-  * 7.0.5 The user can see the boss’s name
+  * 7.0.4 The user can see the [boss’s health](https://github.com/SCCapstone/Bootymeat/wiki/Game-GUI-(One-Player,-Boss-Room))
+  * 7.0.5 The user can see the [boss’s name](https://github.com/SCCapstone/Bootymeat/wiki/Game-GUI-(One-Player,-Boss-Room))
   * 7.0.6 The user can view a map of the floor
   * 7.0.7 The user can see the room layout on the minimap while playing
   * 7.0.8 The user can see their run’s time while playing
-  * 7.0.9 The user can play local multiplayer
+  * 7.0.9 The user can play [local multiplayer](https://github.com/SCCapstone/Bootymeat/wiki/Game-GUI-(Two-Players,-No-Boss))
   * 7.0.10 The user can play with online multiplayer
   * 7.1 Character Actions (Gameplay)
     * 7.1.1 The user can move their character freely with their set controls
@@ -90,16 +90,16 @@ Our requirements are listed by category. Within those categories, the requiremen
   * 8.3 The user can play another game from the victory
   * 8.4 The user can view their time from the victory screen
   * 8.5 The user can view their score from the victory screen
-  * 8.6 The user can access the credits from the victory screen
+  * 8.6 The user can access the [credits](https://github.com/SCCapstone/Bootymeat/wiki/Credits) from the victory screen
 * 9.0 [Game Fail Screen](https://github.com/SCCapstone/Bootymeat/wiki/Failure-Screen)
   * 9.1 The user can quit the game from the fail screen
   * 9.2 The user can access the main menu from the fail screen
   * 9.3 The user can start a new game from the fail screen
   * 9.4 The user can view their time from the fail screen
   * 9.5 the user can view their score from the fail screen
-  * 9.6 The user can access the credits from the fail screen
+  * 9.6 The user can access the [credits](https://github.com/SCCapstone/Bootymeat/wiki/Credits) from the fail screen
   * 9.7 The user can retry a game with the same seed if they fail in easy mode
-* 10.0 [Character Select Screen](https://github.com/SCCapstone/Bootymeat/wiki/Character-Select-Screen)
+* 10.0 [Character Select Screen](https://github.com/SCCapstone/Bootymeat/wiki/New-Run-Setup)
   * 10.1 The user can read a brief description of each class before selection
   * 10.2 The user can select the warrior character class
   * 10.3 The user can select the rogue character class
