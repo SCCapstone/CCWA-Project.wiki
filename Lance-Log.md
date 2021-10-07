@@ -1,3 +1,6 @@
+### Week ending in 8/10:
+Called into group meeting and collaborated with the group to organize the requirements we came up with last week. continued to work on research milestone. implemented a game screen, and main menu into my research project.
+
 ### Week ending in 8/3:
 Went to the group meeting on Wednesday and brainstormed requirements for our game. helped to move the requirements into a spreadsheet to organize them and come up with requirements that we had previously missed. Downloaded unity and began to look at tutorials to work towards completing the research milestone.
 
