@@ -1,7 +1,7 @@
 _**October 9, 2021**_
 _*******_
 
-Finished up my personal research milestone. Added some enemy interactions and got scene transitions working properly.[Research Demo](https://github.com/SCCapstone/research-milestone-MilesL19)
+Finished up my personal research milestone. Added some enemy interactions and got scene transitions working properly. [Research Demo](https://github.com/SCCapstone/research-milestone-MilesL19)
 
 _**October 8, 2021**_
 _*******_
