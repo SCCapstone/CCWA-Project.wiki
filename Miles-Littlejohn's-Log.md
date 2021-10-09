@@ -5,6 +5,7 @@ Finished up my personal research milestone. Added some enemy interactions and go
 
 _**October 8, 2021**_
 _*******_
+
 Continued to work on my personal research milestone. Finished the main menu coding.
 
 _**October 6, 2021**_
