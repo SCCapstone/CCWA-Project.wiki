@@ -3,6 +3,7 @@ Week of October 10th:
 - I helped decide which requirements would be included in our PoC Milestone
 - I added all requirements for the Pause Screen to our Requirements Wiki
 - I created 2 technical issues in GitHub: One for the initial Unity project setup, the other for the implementation of save files in the game.
+- I completed my Research Milestone. Link to the repository is [here](https://github.com/SCCapstone/research-milestone-jterry136)
 
 Week of October 3rd:
 - I came up with 10-15 of our requirements.
