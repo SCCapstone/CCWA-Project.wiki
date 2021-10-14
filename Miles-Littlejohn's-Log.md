@@ -1,3 +1,8 @@
+_**October 13, 2021**_
+_*******_
+
+Today we met and went over the requirements that were approved for our proof of concept that is due in December. I went ahead and marked all of the issues that were approved with a to do tag so that way we can always easily find what we have to do. After that we began putting together UML diagrams to show how we are going to be implementing our systems in the future. We also delegated work to each of the members for when we start development in November. Then we created the architect wiki page in our repo and filled in the information as needed.
+
 _**October 9, 2021**_
 _*******_
 
