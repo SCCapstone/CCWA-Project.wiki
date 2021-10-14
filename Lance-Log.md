@@ -1,3 +1,6 @@
+### Week ending in 8/17:
+Went to the group meeting and collaborated with Jonathan to create the UI diagram, and the rest of the group to make the character UML for the Architecture Milestone
+
 ### Week ending in 8/10:
 Called into group meeting and collaborated with the group to organize the requirements we came up with last week. continued to work on research milestone. implemented a game screen, and main menu into my research project.
 
