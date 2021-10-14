@@ -1,3 +1,6 @@
+Week of October 17th:
+- I removed all of the requested requirements from our PoC milestone on GitHub.
+
 Week of October 10th:
 - I discussed with the group about the priority order of our requirements
 - I helped decide which requirements would be included in our PoC Milestone
