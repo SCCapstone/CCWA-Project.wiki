@@ -25,4 +25,7 @@ As a group we brainstormed requirements and produced 86 of them. We each worked 
 Oct 6, 2021
 As a group we had a discussion which I lead involving the requirements and how they rank compared to each other. It was a very efficient discussion. We then added the now ranked requirements to the wiki, making them more in-depth issues to track the enhancements for the proof of concept. Finally, we added issues to cover the technical requirements for the more back end issues. 
 
+<<4 days working on the research milestone>>
 
+Oct 13, 2021
+Together we worked on making the architecture wiki document. We discussed how we will divide up the work. I made the UML-like chart for both the Rooms and the overall game diagram that showed the interconnections to each of the other diagrams that were created by the other group members. The diagrams were generalized as it isn't known how each of the variables and classes will interact. This meeting was a longer but very productive meeting. We also had a group discussion where we established what libraries, and other similar services would be required to do our project.
