@@ -1,6 +1,7 @@
 Week of October 17th:
 - I removed all of the requested requirements from our PoC milestone on GitHub.
-- Worked on the UI and Characters UML Diagrams
+- I worked on the UI and Characters UML Diagrams
+- I decided that I will be working on the procedural room generation for this game. This includes generating the room shape, enemies, and contents.
 
 Week of October 10th:
 - I discussed with the group about the priority order of our requirements
