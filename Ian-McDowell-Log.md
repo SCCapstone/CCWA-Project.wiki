@@ -1,3 +1,8 @@
+## 11 - 15 Oct
+* We met and discussed the libraries/frameworks used in the project
+* I made the UML diagram for the File Manager
+* I committed to coding the file management and floor generation features
+
 ## 3 - 9 Oct
 * Research Milestone
   * I learned how to use colliders to modify the player character
