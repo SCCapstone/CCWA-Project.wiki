@@ -16,12 +16,12 @@ Our game’s build and package managers are built into the Unity Engine. Virtual
 
 
 
-Who’s doing what
-Miles : Characters scripts and  items scripts 
-Ian: File management, Floor Generation
-Lance: Bosses, UI (moving between screens)
-Jonny: Procedural Room Gen
-Nick: AI of Basic enemies ( movement patterns, attack moments), Traps detection and creation.
+Who’s doing what <br>
+Miles : Characters scripts and  items scripts <br>
+Ian: File management, Floor Generation <br>
+Lance: Bosses, UI (moving between screens) <br>
+Jonathan: Procedural Room Generation <br>
+Nick: AI of Basic enemies ( movement patterns, attack moments), Traps detection and creation. <br>
 
 ![](https://user-images.githubusercontent.com/59876201/137242503-40eb5d5a-25b0-44b8-8071-fb97a304d5a0.png)
 * This is the overall game architecture that we will be implementing.
