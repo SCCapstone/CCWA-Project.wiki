@@ -24,21 +24,20 @@ Jonathan: Procedural Room Generation <br>
 Nick: AI of Basic enemies ( movement patterns, attack moments), Traps detection and creation. <br>
 
 ![](https://user-images.githubusercontent.com/59876201/137242503-40eb5d5a-25b0-44b8-8071-fb97a304d5a0.png)
-* This is the overall game architecture that we will be implementing.
+* The image above is the overall game architecture and the hierarchy of management systems that we will be implementing.
 
 
 ![](https://user-images.githubusercontent.com/59876201/137240657-7f884529-ac5d-4021-a887-a9eefae4a9c7.png)
-
 * The image above describes the general structure of the code that will procedurally build the rooms for our game. The A* is a potential algorithm method that we may use.
 
 ![](https://user-images.githubusercontent.com/59876201/137240795-70942a45-dc62-49e7-b5b3-810518d8ff51.png)
-* The image above describes the general structure of how game scenes for the main menu will be integrated.
+* The image above describes the general structure of game scenes ([views](https://github.com/SCCapstone/Bootymeat/wiki/Main-Menu)) that will be implemented.
 
 ![](https://user-images.githubusercontent.com/59876201/137240808-3d68058c-c5e4-4934-b357-0e8abbcf032e.png)
-* The image above describes the general structure of how file management will be handled.
+* The image above describes the general structure of how user save file management will be handled.
 
 ![](https://user-images.githubusercontent.com/59876201/137242438-f36fa941-ca34-4aa8-aaff-e13828c73adf.png)
-* This screen shows the code methods that will be implemented for characters in our game. It ranges from playing characters, enemies, and bosses.
+* This screen shows the code methods that will be implemented for characters in our game. It ranges from playing characters, enemies, and bosses. Not all fields are filled in as the specifics of each individual enemy and boss have not been decided yet.
 
 
 
