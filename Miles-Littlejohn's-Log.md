@@ -1,3 +1,8 @@
+_**October 20, 2021**_
+_*******_
+
+Today we created our Readme file for our repo and each pushed up our respective parts to the Readme. We left after making sure that everyone had experience with pushing, pulling, and addressing merge conflicts with the repo. A small project was also pushed up to the repo to make sure that we could all work on unity projects from up there. 
+
 _**October 13, 2021**_
 _*******_
 
