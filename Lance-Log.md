@@ -1,3 +1,6 @@
+### Week ending in 8/24:
+Went to the group meeting and wrote the running section of the readme. Made a branch, pushed my changes, merged my branch to main. Also fixed a merge conflict that came up when adding my name to the readme.
+
 ### Week ending in 8/17:
 Went to the group meeting and collaborated with Jonathan to create the UI diagram, and the rest of the group to make the character UML for the Architecture Milestone
 
