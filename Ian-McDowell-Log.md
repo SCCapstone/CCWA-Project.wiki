@@ -1,3 +1,8 @@
+## 17 - 23 Oct
+* We set up the readme and base project
+* I committed a change and pushed it
+* I resolved a merge conflict and pushed it to main
+
 ## 11 - 15 Oct
 * We met and discussed the libraries/frameworks used in the project
 * I made the UML diagram for the File Manager
