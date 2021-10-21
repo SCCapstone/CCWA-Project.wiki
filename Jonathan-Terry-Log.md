@@ -1,5 +1,6 @@
 Week of October 24th:
 - I authored and committed sections of the README file for our program
+- I committed the .gitignore file to the Unity project
 
 Week of October 17th:
 - I removed all of the requested requirements from our PoC milestone on GitHub.
