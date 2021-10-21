@@ -1,3 +1,6 @@
+Week of October 24th:
+- I authored and committed sections of the README file for our program
+
 Week of October 17th:
 - I removed all of the requested requirements from our PoC milestone on GitHub.
 - I worked on the UI and Characters UML Diagrams
