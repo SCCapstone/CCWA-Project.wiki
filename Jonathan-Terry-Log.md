@@ -1,3 +1,8 @@
+Week of October 31st
+- I wrote half of the Security Considerations wiki content.
+- I wrote a few sentences for the Ethical considerations wiki content.
+- I proofread all considerations wiki pages to ensure proper content.
+
 Week of October 24th:
 - I authored and committed sections of the README file for our program
 - I committed the .gitignore file to the Unity project
