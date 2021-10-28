@@ -1,7 +1,12 @@
+## 25 - 29 Oct
+* We met and discussed possible ethical, legal, and security concerns of our application
+* I created the wiki pages for Ethical Issues, Legal Issues, Security Issues
+
 ## 17 - 23 Oct
 * We set up the readme and base project
 * I committed a change and pushed it
 * I resolved a merge conflict and pushed it to main
+* I fixed the location of the game files to work properly with the gitignore
 
 ## 11 - 15 Oct
 * We met and discussed the libraries/frameworks used in the project
