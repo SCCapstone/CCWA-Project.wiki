@@ -1,3 +1,6 @@
+## Week ending in 8/31:
+Attended the weekly meeting. Contributed to and edited the Security and Ethical wiki pages.
+
 ### Week ending in 8/24:
 Went to the group meeting and wrote the running section of the readme. Made a branch, pushed my changes, merged my branch to main. Also fixed a merge conflict that came up when adding my name to the readme.
 
