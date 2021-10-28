@@ -11,9 +11,12 @@
           <li>[[Project Description | Project Description]]</li>
           <li>[[Project Requirements | Requirements]]</li>
           <li>[[Team Organization | Team Organization]]</li>
+          <li>[[Design | Design]]</li>
+          <li>[[Architecture | Architecture]]</li>
+          <li>[[Ethical Issues | Ethical Issues]]</li>
+          <li>[[Legal Issues | Legal Issues]]</li>
+          <li>[[Security Issues | Security Issues]]</li>
         </ul>
-      <li>[[Design | Design]]</li>
-      <li>[[Architecture | Architecture]]</li>
       <li>Logs</li>
         <ul>
           <li>[[Nicholas Del Gigante Log | Nicholas Del Gigante Log]]</li>
