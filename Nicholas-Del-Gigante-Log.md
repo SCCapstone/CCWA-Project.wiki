@@ -28,10 +28,13 @@ As a group we had a discussion which I lead involving the requirements and how t
 <<4 days working on the research milestone>>
 
 Oct 13, 2021
+
 Together we worked on making the architecture wiki document. We discussed how we will divide up the work. I made the UML-like chart for both the Rooms and the overall game diagram that showed the interconnections to each of the other diagrams that were created by the other group members. The diagrams were generalized as it isn't known how each of the variables and classes will interact. This meeting was a longer but very productive meeting. We also had a group discussion where we established what libraries, and other similar services would be required to do our project.
 
 Oct 20, 2021
+
 We gathered to set up the github, we each created a merge conflict, pushed, and pull. I did the paragraph summary portion of the readme helped with other sections. I pushed the little sample game that I made to test the code pushing and the such.
 
 Oct 27, 2021
+
 Together we worked on and finished the Legal, Ethical, Security issues wiki pages. We had a discussion making sure we covered all of our bases on these wiki pages. I personally worked on the Legal issues Wiki page, and had the other group members proof read it. I made sure to cover the Unity terms of service which is at the upmost importance as that is the foundation of our game. 
