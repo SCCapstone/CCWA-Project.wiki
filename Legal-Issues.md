@@ -1,6 +1,6 @@
 We do not plan to market the game for money therefore not needing the Unity pro license as it will not be monetarily distributed. All third-party assets or sprites will be cited and credited in the game credits along with unity. The Unity terms of service for both the asset store and for Unity as a whole will be followed. These terms of service are outlined as such:
 
-* [Unity Terms-of-Service](​​https://unity3d.com/legal/terms-of-service)
+* [Unity Terms-of-Service](https://unity3d.com/legal/terms-of-service)
 
 * [Unity Asset Store Terms](https://unity3d.com/legal/as_terms)
 
