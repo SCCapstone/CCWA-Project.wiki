@@ -1,1 +1,4 @@
-security issues
+This game has no online component so the only major potential security flaws we foresee would be through unauthorized redistributions or modifications that the user may download.  Any modification or redistributions of our software are not condoned by this team and do not reflect our development ideologies. We do not take responsibility for damages caused to players’ systems from the download and utilization of unauthorized software and modifications.
+
+Minimal information is kept by our software. This information includes save files used for the purpose of storing a user’s run times, achievements, and stats. This information will not be personally identified.
+Possible attack vectors for our software include malicious manipulation of our source code. This code could potentially be modified to contain general malware or any number of other threats. We recognize these threats as harmful, but out of our control. We will do our best to protect our source code but cannot take responsibility for the actions of others.
