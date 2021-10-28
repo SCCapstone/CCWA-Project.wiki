@@ -1,3 +1,9 @@
+
+_**October 27, 2021**_
+_*******_
+
+Today we met and wrote out the Ethical, Legal, and Security issues of our project and added them to our wiki.
+
 _**October 20, 2021**_
 _*******_
 
