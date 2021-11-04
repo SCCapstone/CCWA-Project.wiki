@@ -38,3 +38,7 @@ We gathered to set up the github, we each created a merge conflict, pushed, and 
 Oct 27, 2021
 
 Together we worked on and finished the Legal, Ethical, Security issues wiki pages. We had a discussion making sure we covered all of our bases on these wiki pages. I personally worked on the Legal issues Wiki page, and had the other group members proof read it. I made sure to cover the Unity terms of service which is at the upmost importance as that is the foundation of our game. 
+
+Nov 3, 2021
+
+We decided on what portion of the proof of concept we each were going to work on. I'm working on enemy AI and path-finding, so I started doing further research into how to apply an A* search to Unity. I plan to continue to research it after the meeting.
