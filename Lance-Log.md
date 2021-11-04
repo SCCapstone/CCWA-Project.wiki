@@ -1,16 +1,19 @@
-## Week ending in 8/31:
+### week ending in 11/07:
+attended the weekly meeting. 
+
+### Week ending in 10/31:
 Attended the weekly meeting. Contributed to and edited the Security and Ethical wiki pages.
 
-### Week ending in 8/24:
+### Week ending in 10/24:
 Went to the group meeting and wrote the running section of the readme. Made a branch, pushed my changes, merged my branch to main. Also fixed a merge conflict that came up when adding my name to the readme.
 
-### Week ending in 8/17:
+### Week ending in 10/17:
 Went to the group meeting and collaborated with Jonathan to create the UI diagram, and the rest of the group to make the character UML for the Architecture Milestone
 
-### Week ending in 8/10:
-Called into group meeting and collaborated with the group to organize the requirements we came up with last week. continued to work on research milestone. implemented a game screen, and main menu into my research project.
+### Week ending in 10/10:
+Called into the group meeting and collaborated with the group to organize the requirements we came up with last week. continued to work on research milestone. implemented a game screen, and main menu into my research project.
 
-### Week ending in 8/3:
+### Week ending in 10/3:
 Went to the group meeting on Wednesday and brainstormed requirements for our game. helped to move the requirements into a spreadsheet to organize them and come up with requirements that we had previously missed. Downloaded unity and began to look at tutorials to work towards completing the research milestone.
 
 ### Week ending in 9/26:
