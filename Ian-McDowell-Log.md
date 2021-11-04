@@ -1,3 +1,9 @@
+## 1 - 5 Nov
+* I added the YamlDotNet library to the Unity project
+* I tested the YamlDotNet library to ensure we can save and load files
+* I created the FileManager script
+  * I created blank functions and classes with the names and parameters specified in the architecture page
+
 ## 25 - 29 Oct
 * We met and discussed possible ethical, legal, and security concerns of our application
 * I created the wiki pages for Ethical Issues, Legal Issues, Security Issues
