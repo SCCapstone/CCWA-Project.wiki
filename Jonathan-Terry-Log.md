@@ -1,3 +1,7 @@
+Week of November 7th
+- I started working on procedural generation of rooms.
+- I did research on cellular automata, which I think will be a valid approach to procedural generation.
+
 Week of October 31st
 - I wrote half of the Security Considerations wiki content.
 - I wrote a few sentences for the Ethical considerations wiki content.
