@@ -1,7 +1,12 @@
+_**November 4, 2021**_
+_*******_
+
+Got most of the layout for the first page of the tutorial screen working.
+
 _**November 3, 2021**_
 _*******_
 
-Today we started coding on our build for the demo. I've started by taking some of the main scenes that will need to be made in order to navigate through our game. Today I finished the main screen and the tutorial screens.
+Today we started coding on our build for the demo. I've started by taking some of the main scenes that will need to be made in order to navigate through our game. Today I finished the main screen and started the tutorial screens.
 
 
 
