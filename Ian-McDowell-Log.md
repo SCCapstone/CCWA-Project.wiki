@@ -1,10 +1,16 @@
-## 1 - 5 Nov
+## 1 - 7 Nov
 * I added the YamlDotNet library to the Unity project
 * I tested the YamlDotNet library to ensure we can save and load files
 * I created the FileManager script
   * I created blank functions and classes with the names and parameters specified in the architecture page
+  * I added detailed comments for each class and function
+  * I made constructors for the PlayerState, GameState, and FileData classes (changed from structs to classes)
+  * I made input validation for PlayerState and GameState
+  * I implemented the ConvertToYAML and LoadFromYAML methods of FileData for saving and loading
+  * I implemented a basic save and load function in FileManager (need to test edge cases before I can say it is complete)
+* I made a global constants file (Constants.cs) to be referenced by any other script to consolidate code for constants across the project
 
-## 25 - 29 Oct
+## 24 - 30 Oct
 * We met and discussed possible ethical, legal, and security concerns of our application
 * I created the wiki pages for Ethical Issues, Legal Issues, Security Issues
 
@@ -14,7 +20,7 @@
 * I resolved a merge conflict and pushed it to main
 * I fixed the location of the game files to work properly with the gitignore
 
-## 11 - 15 Oct
+## 10 - 16 Oct
 * We met and discussed the libraries/frameworks used in the project
 * I made the UML diagram for the File Manager
 * I committed to coding the file management and floor generation features
