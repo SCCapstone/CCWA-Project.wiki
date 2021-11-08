@@ -1,3 +1,8 @@
+Week of November 14th
+- I made an initial commit with Room Generation features:
+- Created a Room class to represent one specific room on a floor
+- Created a RoomGenerator class to generate multiple rooms for each floor
+
 Week of November 7th
 - I started working on procedural generation of rooms.
 - I did research on cellular automata, which I think will be a valid approach to procedural generation.
