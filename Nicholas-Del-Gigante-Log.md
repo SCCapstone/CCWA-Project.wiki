@@ -42,3 +42,10 @@ Together we worked on and finished the Legal, Ethical, Security issues wiki page
 Nov 3, 2021
 
 We decided on what portion of the proof of concept we each were going to work on. I'm working on enemy AI and path-finding, so I started doing further research into how to apply an A* search to Unity. I plan to continue to research it after the meeting.
+
+Nov 8, 2021
+
+I put a time into learning about applying a grid layout and the A* algorithm in unity. 
+
+Nov 10, 2021
+We touched base together and talked about what each of us are working on and made sure each of us were doing what we should be. 
