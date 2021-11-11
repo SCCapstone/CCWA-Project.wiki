@@ -1,5 +1,8 @@
-### week ending in 11/07:
-attended the weekly meeting. 
+### Week ending in 11/14:
+Attended the weekly meeting. commited the template of the settings page. began to work on the template of the achievements page.
+
+### Week ending in 11/07:
+attended the weekly meeting. began to make the basic setup of the settings page.
 
 ### Week ending in 10/31:
 Attended the weekly meeting. Contributed to and edited the Security and Ethical wiki pages.
