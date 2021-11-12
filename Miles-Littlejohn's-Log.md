@@ -1,3 +1,8 @@
+_**November 10, 2021**_
+_*******_
+
+Had our weekly check-in meeting. Everybody seems to be doing a good job keeping up with their end of things so far. I have the plan to finish up the ending main scenes and find some assets for the characters and perhaps the items that we plan to use.
+
 _**November 4, 2021**_
 _*******_
 
