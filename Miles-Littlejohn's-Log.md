@@ -1,3 +1,8 @@
+_**November 11, 2021**_
+_*******_
+
+Made a branch to start adding character scripts and also work on the starting a new run scene. Also found some potential assets to use for the character player models.
+
 _**November 10, 2021**_
 _*******_
 
