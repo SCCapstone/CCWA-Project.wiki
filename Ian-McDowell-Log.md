@@ -1,4 +1,11 @@
-## 1 - 7 Nov
+## 7 - 13 Nov
+* I made a global constants file (Constants.cs) to be referenced by any other script to consolidate code for constants across the project
+* I made the file manager create a saves directory and default save files upon game start if they don't already exist
+* I added input validation for the FileData constructor and FileManager methods
+* I generalized some of the file manager code in case we change the number of save files
+* I added documentation comments to the FileManager class and added comments about the return values of non-void functions
+
+## 31 Oct - 6 Nov
 * I added the YamlDotNet library to the Unity project
 * I tested the YamlDotNet library to ensure we can save and load files
 * I created the FileManager script
@@ -8,7 +15,6 @@
   * I made input validation for PlayerState and GameState
   * I implemented the ConvertToYAML and LoadFromYAML methods of FileData for saving and loading
   * I implemented a basic save and load function in FileManager (need to test edge cases before I can say it is complete)
-* I made a global constants file (Constants.cs) to be referenced by any other script to consolidate code for constants across the project
 
 ## 24 - 30 Oct
 * We met and discussed possible ethical, legal, and security concerns of our application
