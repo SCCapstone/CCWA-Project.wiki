@@ -1,3 +1,13 @@
+_**November 15, 2021**_
+_*******_
+
+Attempting to fix the player animations and berserk functionality. May add working attack function.
+
+_**November 14, 2021**_
+_*******_
+
+Used assets to make the first warrior player character. Currently have it moving, able to activate berserk mode (even though it's kinda glitched atm), and some animations playing with it. 
+
 _**November 11, 2021**_
 _*******_
 
