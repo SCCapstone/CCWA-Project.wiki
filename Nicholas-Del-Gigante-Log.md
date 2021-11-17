@@ -49,3 +49,6 @@ I put a time into learning about applying a grid layout and the A* algorithm in 
 
 Nov 10, 2021
 We touched base together and talked about what each of us are working on and made sure each of us were doing what we should be. 
+
+Nov 16, 2021
+I've been working on the path finding for enemies, making a grid system and nodes that can easily work for implementation of the A* algorithm to translate to the actual game gui.
