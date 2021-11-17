@@ -1,3 +1,8 @@
+_**November 16, 2021**_
+_*******_
+
+Berserk works as intended as well as the basis for the attack functionality. Movement also has animations coded to work with them. 
+
 _**November 15, 2021**_
 _*******_
 
