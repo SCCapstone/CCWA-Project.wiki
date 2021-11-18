@@ -52,3 +52,6 @@ We touched base together and talked about what each of us are working on and mad
 
 Nov 16, 2021
 I've been working on the path finding for enemies, making a grid system and nodes that can easily work for implementation of the A* algorithm to translate to the actual game gui.
+
+Nov 17, 2021
+I worked on merging my Pathfinding, Grid, EnemyMovement classes to the branch work. I will work on implementing the FindPath() function to use the list of Vector3. Then use the list to move the enemies.
