@@ -1,7 +1,7 @@
 _**November 17, 2021**_
 _*******_
 
-Met up at our weekly meeting to discuss everyone's progress on the project and pull down 
+Met up at our weekly meeting to discuss everyone's progress on the project and pull down all of the current progress that we've made. Everyone seems to be making steady progress so far! For the rest of the week I plan to 
 
 _**November 16, 2021**_
 _*******_
