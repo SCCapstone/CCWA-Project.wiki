@@ -1,3 +1,8 @@
+_**November 17, 2021**_
+_*******_
+
+Met up at our weekly meeting to discuss everyone's progress on the project and pull down 
+
 _**November 16, 2021**_
 _*******_
 
