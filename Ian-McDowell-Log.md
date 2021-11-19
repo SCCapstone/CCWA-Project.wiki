@@ -1,3 +1,7 @@
+## 14 - 20 Nov
+* Created Floor and Floor Generation Scripts
+* Created File Select screen layout as in the design page
+
 ## 7 - 13 Nov
 * I made a global constants file (Constants.cs) to be referenced by any other script to consolidate code for constants across the project
 * I made the file manager create a saves directory and default save files upon game start if they don't already exist
