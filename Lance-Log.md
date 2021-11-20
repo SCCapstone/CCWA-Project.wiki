@@ -1,3 +1,6 @@
+### Week ending in 11/21:
+Attended the weekly meeting. improved template of settings page. made achievements branch. added a functional achievements page.
+
 ### Week ending in 11/14:
 Attended the weekly meeting. commited the template of the settings page. began to work on the template of the achievements page.
 
