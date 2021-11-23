@@ -1,3 +1,8 @@
+_**November 22, 2021**_
+_*******_
+
+Added code to fix character animation via the blend tree and figured out why one of my menus wasn't working as intended.
+
 _**November 17, 2021**_
 _*******_
 
