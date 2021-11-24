@@ -1,3 +1,8 @@
+_**November 23, 2021**_
+_*******_
+
+Added the rogue character scripts.
+
 _**November 22, 2021**_
 _*******_
 
