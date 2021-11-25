@@ -1,3 +1,7 @@
+## 21 - 27 Nov
+* Implemented Floor class
+* Implemented a floor layout generator that works for any number of rooms
+
 ## 14 - 20 Nov
 * Created Floor and Floor Generation Scripts
 * Created File Select screen layout as in the design page
