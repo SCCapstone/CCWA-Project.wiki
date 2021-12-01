@@ -1,7 +1,7 @@
 _**November 30, 2021**_
 _*******_
 
-Over the course of the break, I put in a lot of work to finish up attacking as a player character, and adding visual elements to allow the user to see their character's health and stamina. Currently working to fill out the rest of the rogue's character scripts and going to start work on displaying enemy and boss health on the gameplay screen.
+Over the course of the break, I put in a lot of work to finish up attacking as a player character, and adding visual elements to allow the user to see their character's health and stamina. Made prefabs for all of the game objects that involve these elements so that they can easily be loaded when the game is ready to start. Currently working to fill out the rest of the rogue's character scripts concerning shadow and going to start work on displaying enemy and boss health on the gameplay screen.
 
 _**November 24, 2021**_
 _*******_
