@@ -1,5 +1,6 @@
 _**November 30, 2021**_
 _*******_
+
 Over the course of the break, I put in a lot of work to finish up attacking as a player character, and adding visual elements to allow the user to see their character's health and stamina. Currently working to fill out the rest of the rogue's character scripts and going to start work on displaying enemy and boss health on the gameplay screen.
 
 _**November 24, 2021**_
