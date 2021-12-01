@@ -1,6 +1,17 @@
+## 28 - 4 Dec
+* Implemented the File Select screen
+  * Files now show their values on the file select screen
+  * Files can now be deleted on the file select screen
+  * Files can now be loaded on the file select screen
+* Implemented the Floor Generator
+  * Using the floor layout, the exit locations needed for each room (north,south,east,west) are now generated
+  * Using the exit locations, floor layout, and RoomGenerator, an array of rooms is generated based on the needs of the floor
+  * The floor can currently be rendered 1 room at a time (but it is confirmed to generate the whole floor for the given seed)
+
 ## 21 - 27 Nov
 * Implemented Floor class
-* Implemented a floor layout generator that works for any number of rooms
+* Implemented a floor layout generator 
+  * Given a number of rooms and a seed, the method returns an integer map with a layout of the floor with room positions
 
 ## 14 - 20 Nov
 * Created Floor and Floor Generation Scripts
