@@ -1,3 +1,12 @@
+Week of November 28th
+- I added functionality to generate rooms by seed into the room generation functions.
+- I got the Tilemap displaying on the screen, and some placeholder tiles to display walls and floors
+- I got started generating exit locations for each room. Currently, rooms generate with one exit location.
+
+Week of November 21st
+- I reworked the room generation to utilize a room object instead of just holding the 2d array of coordinates. In this way, multiple Rooms can be generated for each floor.
+- I created the Room object. this object holds data about each room.
+
 Week of November 14th
 - I made an initial commit with Room Generation features:
 - Created a Room class to represent one specific room on a floor
