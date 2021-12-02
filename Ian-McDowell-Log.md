@@ -1,4 +1,9 @@
 ## 28 - 4 Dec
+* Modified scenes to ensure the UI displays correctly
+* Got a sword attack sound effect https://freesound.org/people/lmbubec/sounds/118792/
+* Implemented the sound effect when the player attacks
+* Made a boss
+  * Boss' name displays when on screen and goes away when it dies
 * Implemented the File Select screen
   * Files now show their values on the file select screen
   * Files can now be deleted on the file select screen
