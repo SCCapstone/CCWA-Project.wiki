@@ -75,6 +75,7 @@ Our requirements are listed by category. Within those categories, the requiremen
     * 7.1.14 The user can trigger traps that either hinder or damage their character
     * 7.1.15 The user can pick up and use power ups
     * 7.1.16 The user can pick up score increasing treasure from unlocked
+    * 7.1.17 The user can use a cheat feature to move forward in the game
   * 7.2 Character Attributes (Gameplay)
     * 7.2.1 The user can see their health while playing
     * 7.2.2 The user’s character can die if it runs out of health
