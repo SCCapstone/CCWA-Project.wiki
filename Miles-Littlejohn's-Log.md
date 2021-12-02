@@ -1,3 +1,8 @@
+_**December 1, 2021**_
+_*******_
+Met up for our usual meeting before the proof of concept is due and got a lot of progress done! For me personally, I made both the warrior and rogue scripts give a visual indication of their special modes and I created a unity object to test attacking properly. Turns out, the attacking functions on the characters need a little bit of work, but other than that it calculates the damage and destroys the enemy game object as it's supposed to. Currently working to fix bugs with that and to get the display for enemy health to work. Also got Ian to help with making a health bar and name for the boss enemies.
+
+
 _**November 30, 2021**_
 _*******_
 
