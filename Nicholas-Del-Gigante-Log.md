@@ -55,3 +55,9 @@ I've been working on the path finding for enemies, making a grid system and node
 
 Nov 17, 2021
 I worked on merging my Pathfinding, Grid, EnemyMovement classes to the branch work. I will work on implementing the FindPath() function to use the list of Vector3. Then use the list to move the enemies.
+
+Nov 24, 2021
+I spent a long time trouble shooting and fixing up the bugs and issues of the Pathfinding class.  I have implemented the functionality to move the enemies along the list of vector 3s in the EnemyMovement class.
+
+Dec 1, 2021
+We all met at the library to work on integrating our code together, I worked with Jonathan specifically to make sure the room map could be passed into the Pathfinding class to generate the unwalkable areas(walls and such). A lot of little things were worked on to overall make sure our individual work fit together.
