@@ -1,3 +1,7 @@
+### Week ending in 12/5:
+Attended the weekly meeting, worked with nick to troubleshoot the pathfinding. created gameover screen and wrote the controller script for the screen. made player deaths load failure screen. created the pause screen and controller.
+
+### Week ending in 11/28:
 ### Week ending in 11/21:
 Attended the weekly meeting. improved template of settings page. made achievements branch. added a functional achievements page.
 
