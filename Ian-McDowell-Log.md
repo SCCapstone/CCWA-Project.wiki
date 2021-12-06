@@ -1,4 +1,13 @@
 ## 28 - 4 Dec
+* December 3rd we got a large amount of work done. Everybody came together to work on what was left.
+  * I connected the Main Menu to the File Select screen, making sure the File Manager is accessible from every scene
+  * I made sure that variables can be loaded from the save files
+  * I fixed an issue with the pathfinding not being able to properly get the current room from the floor generator
+  * I added a function to generate a new floor based on the current seed and a given floor number
+  * I enabled the floor generator to generate a different random floor each time for a more unique player experience
+  * After a good amount of time, I was able to find the issue with the pathfinding that caused enemies to get stuck in the middle of a room
+  * I enabled file to be saved after a floor is complete
+  * I got variables from the save file to load a mid-progress run
 * Modified scenes to ensure the UI displays correctly
 * Got a sword attack sound effect https://freesound.org/people/lmbubec/sounds/118792/
 * Implemented the sound effect when the player attacks
