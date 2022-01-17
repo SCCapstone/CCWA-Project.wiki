@@ -1,4 +1,7 @@
-## 28 - 4 Dec
+## 9 - 15 Jan
+* Set up meeting time for this semester and looked over milestones for the semester
+
+## 28 Nov - 4 Dec
 * December 3rd we got a large amount of work done. Everybody came together to work on what was left.
   * I connected the Main Menu to the File Select screen, making sure the File Manager is accessible from every scene
   * I made sure that variables can be loaded from the save files
