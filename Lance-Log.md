@@ -1,3 +1,9 @@
+### Week ending in 1/23:
+Attended the weekly meeting and discussed which requirements we will be implementing for the beta release and looked at the Unity Testing Framework
+
+### Week ending in 1/16:
+I did nothing this week
+
 ### Week ending in 12/5:
 Attended the weekly meeting, worked with nick to troubleshoot the pathfinding. created gameover screen and wrote the controller script for the screen. made player deaths load failure screen. created the pause screen and controller. made a scenecontroller script to make centralize all of the shared scene management button methods. made the settings screen accessible from the pause menu and the pause menu overlay over the gameplay screen. Fixed issue were user was able to bypass file select screen (main menu -> settings -> tutorial -> new run). added functionality so boss generates in last room of the floor
 
