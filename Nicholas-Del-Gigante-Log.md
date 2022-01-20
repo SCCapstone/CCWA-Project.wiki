@@ -65,3 +65,6 @@ We all met at the library to work on integrating our code together, I worked wit
 Dec 1-3, 2021
 
 We all worked on helping each other with each others bugs, I helped Jonathan with room generation. Jonathan and Ian helped me with the Pathfinding bugs. Created both a working Health kit and Stamina kit functionality where when you pick them up they heal their respective attributes. The Pathfinding when fully debugged from logic errors was a very jittery and got caught a lot so I beefed up the chasing a bit more to actually chase the player gameObject itself instead of the node the object is on. I also helped with a lot of git issues and had some myself. I also changed some of my class names and variable names to not be too confusing as compared to others code, for example I changed my Grid class to PathfindingGrid class so it won't be confused with unity in-built grid or Jonathan's room generation Grid.
+
+January 19, 2021
+Discussed the requirements for the beta release as well as research ways of testing. We reconvened together and planned for the upcoming semester. 
