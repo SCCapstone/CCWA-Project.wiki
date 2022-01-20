@@ -1,3 +1,10 @@
+Week of January 17th
+- Attended first meeting
+- Discussed which requirements to include in the Beta Testing Milestone
+
+Week of January 10th
+- I did nothing this week
+
 Week of November 28th
 - I added functionality to generate rooms by seed into the room generation functions.
 - I got the Tilemap displaying on the screen, and some placeholder tiles to display walls and floors
