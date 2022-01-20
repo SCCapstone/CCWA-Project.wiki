@@ -1,3 +1,8 @@
+_**January 19, 2021**_
+_*******_
+
+Met up for our weekly meeting and discussed necessary requirements for our beta release and also looked into getting a tester for our unity project. Moved the issues into the gitHub with their proper milestone tag.
+
 _**December 3, 2021**_
 _*******_
 Met up on the final day to get a LOT of work done. Had to revamp some attributes in all the character scripts. Essentially we've made rogue the character to be used during the demo and had to tune some boss and enemy collision scripts to handle that. Helped out Lance with fixing tutorial screens, settings screens, and transitioning between the screens. Had to fix multiple merge conflicts. Made the demo video.
