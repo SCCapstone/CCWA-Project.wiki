@@ -1,3 +1,7 @@
+## 16 - 22 Jan
+* Discussed what to implement for Beta Release Milestone
+* Started learning how to do Unit and Behavioral tests in Unity
+
 ## 9 - 15 Jan
 * Set up meeting time for this semester and looked over milestones for the semester
 
