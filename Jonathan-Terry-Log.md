@@ -1,3 +1,7 @@
+Week of January 30th
+- Created the Behavioral Tests folder for the project
+- Helped fix a bug that occurred when first implementing the testing framework
+
 Week of January 17th
 - Attended first meeting
 - Discussed which requirements to include in the Beta Testing Milestone
