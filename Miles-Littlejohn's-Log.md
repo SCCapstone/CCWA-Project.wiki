@@ -1,3 +1,8 @@
+_**January 26, 2021**_
+_*******
+
+Assigned issues to people and got unity testing environment setup. Will each write tests for behavior and unit later.
+
 _**January 19, 2021**_
 _*******_
 
