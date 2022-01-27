@@ -1,3 +1,9 @@
+## 23 - 29 Jan
+* Assigned Beta Milestone issues to each person
+* Followed test making tutorial
+* Set up Unity project for tests
+* Reconfigured packages for assembly definitions
+
 ## 16 - 22 Jan
 * Discussed what to implement for Beta Release Milestone
 * Started learning how to do Unit and Behavioral tests in Unity
