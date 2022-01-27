@@ -1,3 +1,6 @@
+### Week ending in 1/30:
+Attended the weekly meeting. Researched Assembly Definitions and how they are used in the context of testing. Solved an issue that arose when we were implementing our tests where the addition of an Assembly Definition no longer let the code compile. We had to add references from Assembly Definitions in all of the packages we installed into our new Assembly Definitions.
+
 ### Week ending in 1/23:
 Attended the weekly meeting and discussed which requirements we will be implementing for the beta release and looked at the Unity Testing Framework
 
