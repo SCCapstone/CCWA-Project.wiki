@@ -1,4 +1,7 @@
 ## 23 - 29 Jan
+* Updated Testing section of Readme
+* Learned how to run tests from the command line
+* Made a Unit Test for the Room Generator
 * Assigned Beta Milestone issues to each person
 * Followed test making tutorial
 * Set up Unity project for tests
