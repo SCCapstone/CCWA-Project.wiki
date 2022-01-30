@@ -1,3 +1,8 @@
+_**January 30, 2021**_
+_*******
+
+Made a branch to test out making unit and behavioral tests for our project. Selected a set of tests and instructions to be uploaded for our deadline
+
 _**January 26, 2021**_
 _*******
 
