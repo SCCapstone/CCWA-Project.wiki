@@ -1,5 +1,6 @@
 Week of January 30th
 - Created the Behavioral Tests folder for the project
+- Wrote a behavioral test for player movement
 - Helped fix a bug that occurred when first implementing the testing framework
 
 Week of January 17th
