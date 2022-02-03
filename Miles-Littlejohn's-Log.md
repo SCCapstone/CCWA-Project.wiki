@@ -1,14 +1,19 @@
-_**January 30, 2021**_
+_**February 2, 2022**_
+_*******
+
+Touched basis for how we need to start work on our beta release, as for me personally gonna try to tackle some of the easier bugs by Wednesday of next week
+
+_**January 30, 2022**_
 _*******
 
 Made a branch to test out making unit and behavioral tests for our project. Selected a set of tests and instructions to be uploaded for our deadline
 
-_**January 26, 2021**_
+_**January 26, 2022**_
 _*******
 
 Assigned issues to people and got unity testing environment setup. Will each write tests for behavior and unit later.
 
-_**January 19, 2021**_
+_**January 19, 2022**_
 _*******_
 
 Met up for our weekly meeting and discussed necessary requirements for our beta release and also looked into getting a tester for our unity project. Moved the issues into the gitHub with their proper milestone tag.
