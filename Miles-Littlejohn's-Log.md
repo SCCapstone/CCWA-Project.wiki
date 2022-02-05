@@ -1,3 +1,8 @@
+_**February 5, 2022**_
+_*******
+
+Began working on issue no. 118, no. 102, and fixing no. 44.
+
 _**February 2, 2022**_
 _*******
 
