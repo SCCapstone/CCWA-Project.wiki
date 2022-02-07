@@ -1,3 +1,6 @@
+## 30 Jan - 6 Feb
+* Established order to work on Beta Milestone Issues and timing for working on multi-assignee issues
+
 ## 23 - 29 Jan
 * Updated Testing section of Readme
 * Learned how to run tests from the command line
