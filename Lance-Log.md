@@ -1,3 +1,9 @@
+### Week ending in 2/13:
+Attended the weekly meeting. Implemented the game clock using unity's built-in Time interface. the clock will stop when the game is paused. and is displayed when a run is over.
+
+### Week ending in 2/6:
+this week I did some research into how to implement a clock into our game
+
 ### Week ending in 1/30:
 Attended the weekly meeting. Researched Assembly Definitions and how they are used in the context of testing. Solved an issue that arose when we were implementing our tests where the addition of an Assembly Definition no longer let the code compile. We had to add references from Assembly Definitions in all of the packages we installed into our new Assembly Definitions.
 
