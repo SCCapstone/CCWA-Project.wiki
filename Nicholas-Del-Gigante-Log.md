@@ -74,3 +74,6 @@ We met together and worked on testing. Together we brainstormed how to solve and
 
 Feb 2, 2022
 We touched base together and talked about what each of us will be working on together.
+
+Feb 6-9, 2022
+I have been working on the pick ups allowing for keys to be gained from the player then started working on chests and filling them with powerups.
