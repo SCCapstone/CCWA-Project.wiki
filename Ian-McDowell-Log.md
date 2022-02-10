@@ -1,3 +1,7 @@
+## 6 - 12 Feb
+* Fixed the load game causes blank world bug.
+* Added floor number tracker on pause screen.
+
 ## 30 Jan - 6 Feb
 * Established order to work on Beta Milestone Issues and timing for working on multi-assignee issues
 
