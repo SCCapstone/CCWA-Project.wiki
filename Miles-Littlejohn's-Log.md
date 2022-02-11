@@ -1,3 +1,13 @@
+_**February 10, 2022**_
+_*******
+
+Continued work on issues 118, 102, and 44. Also went and revamped menu button scene navigation for the whole project.
+
+_**February 9, 2022**_
+_*******
+
+Met for our weekly meeting virtually to discuss everyone's progress so far.
+
 _**February 5, 2022**_
 _*******
 
