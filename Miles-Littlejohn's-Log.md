@@ -1,3 +1,8 @@
+_**February 12, 2022**_
+_*******
+
+Completed and closed issues 118, 102, and 44. Currently working on issue 110 and making the player character slightly bigger.
+
 _**February 10, 2022**_
 _*******
 
