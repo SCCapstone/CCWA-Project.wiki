@@ -1,3 +1,8 @@
+_**February 16, 2022**_
+_*******
+
+Worked on issues 110, 109, and 108. Also met for weekly meeting
+
 _**February 12, 2022**_
 _*******
 
