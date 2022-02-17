@@ -1,3 +1,7 @@
+## 13 - 19 Feb
+* Fixed bug where file was not saved after losing a run
+* Added minimap to the gameplay screen
+
 ## 6 - 12 Feb
 * Fixed the load game causes blank world bug.
 * Added floor number tracker on pause screen.
