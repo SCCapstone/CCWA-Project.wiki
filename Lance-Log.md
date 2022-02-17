@@ -1,3 +1,6 @@
+### Week ending in 2/20:
+Attended the weekly meeting. merged initial clock functionality from clock branch into main, and dealt with a merge conflict. added score to Game Over scene.
+
 ### Week ending in 2/13:
 Attended the weekly meeting. Implemented the game clock using unity's built-in Time interface. the clock will stop when the game is paused. and is displayed when a run is over.
 
