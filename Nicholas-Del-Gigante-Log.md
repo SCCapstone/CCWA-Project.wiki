@@ -77,3 +77,6 @@ We touched base together and talked about what each of us will be working on tog
 
 Feb 6-9, 2022
 I have been working on the pick ups allowing for keys to be gained from the player then started working on chests and filling them with powerups.
+
+Feb 14-16, 2022
+The days prior to our meeting on the 16th I worked on making an ensnared status effect and the Bear trap. During the meeting we worked together to resolve merge conflicts, help each other with errors. I helped miles with git issues, and Ian helped me with audio player not triggering on the Bear Trap. During the meeting I also made it so the player character has invincibility for a short period after receiving damage so the player doesn't immediately after impacting an enemy.  
