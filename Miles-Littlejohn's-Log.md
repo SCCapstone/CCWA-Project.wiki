@@ -1,7 +1,17 @@
+_**February 21, 2022**_
+_*******
+
+Closed issues 110, 107, and 104. Continuing progress on issues 109 and 108.
+
+_**February 20, 2022**_
+_*******
+
+Researched adjusting master sound for the game. Also completed issue 110 but have yet to push until I can finish issue 107.
+
 _**February 16, 2022**_
 _*******
 
-Worked on issues 110, 109, and 108. Also met for weekly meeting
+Worked on issues 110, 109, and 108. Also met for weekly meeting to discuss progress and any problems that may have been arising. Addressed a few merge conflicts with recent commits.
 
 _**February 12, 2022**_
 _*******
