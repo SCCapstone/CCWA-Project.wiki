@@ -1,3 +1,9 @@
+## 20 - 26 Feb
+* Added run retry functionality
+  * If in easy mode with speedrun mode turned off, it will retry with the same seed
+  * Otherwise it will start a new run with the same player class.
+* Added custom seed selection functionality
+
 ## 13 - 19 Feb
 * Fixed bug where file was not saved after losing a run
 * Added minimap to the gameplay screen
