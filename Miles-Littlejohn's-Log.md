@@ -1,3 +1,13 @@
+_**February 24, 2022**_
+_*******
+
+Linking the sound controller to the updated character classes.
+
+_**February 23, 2022**_
+_*******
+
+Met for weekly meeting in person. Worked with Lance to help finish up issues with the achievements screens that I didn't catch, and also helped Nick with implementation of some of the status effects in the game. Addressed an issue from back in December with a few character scripts that concerned taking damage so that we can have the warrior character properly working in the game as an option for the player to choose soon. Had to address a couple of merge conflicts on my machine, but overall a decent amount of progress was made. Should be able to wrap up the requirements for this milestone soon.
+
 _**February 21, 2022**_
 _*******
 
