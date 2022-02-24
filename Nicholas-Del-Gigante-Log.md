@@ -80,3 +80,6 @@ I have been working on the pick ups allowing for keys to be gained from the play
 
 Feb 14-16, 2022
 The days prior to our meeting on the 16th I worked on making an ensnared status effect and the Bear trap. During the meeting we worked together to resolve merge conflicts, help each other with errors. I helped miles with git issues, and Ian helped me with audio player not triggering on the Bear Trap. During the meeting I also made it so the player character has invincibility for a short period after receiving damage so the player doesn't immediately after impacting an enemy.  
+
+Feb 20-22, 2022
+Made the poisoned status effect as well as the poison spill trap.
