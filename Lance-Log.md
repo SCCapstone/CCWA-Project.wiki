@@ -1,3 +1,6 @@
+### Week ending in 2/27:
+Attended the weekly meeting. Update the achievements page so it correctly loads achievements, changes text, selectss buttons, and changes the color of completed achievements.
+
 ### Week ending in 2/20:
 Attended the weekly meeting. merged initial clock functionality from clock branch into main, and dealt with a merge conflict. added score to Game Over scene.
 
