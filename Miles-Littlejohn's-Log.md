@@ -1,3 +1,8 @@
+_**February 27, 2022**_
+_*******
+
+Started and completed issue #106 with the help of Nick.
+
 _**February 24, 2022**_
 _*******
 
