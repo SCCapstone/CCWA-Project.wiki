@@ -4,6 +4,8 @@
   * Otherwise it will start a new run with the same player class.
 * Added custom seed selection functionality
 * Moved on-death code from PlayerRogue class to parent Character class 
+* Fixed minimap after door fix
+* Uploaded tag and binaries for Beta Release
 
 ## 13 - 19 Feb
 * Fixed bug where file was not saved after losing a run
