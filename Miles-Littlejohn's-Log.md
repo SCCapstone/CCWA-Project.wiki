@@ -1,7 +1,7 @@
 _**February 27, 2022**_
 _*******
 
-Started and completed issue #106 with the help of Nick.
+Started and completed issue #106 with the help of Nick. Met with the group to finish up any remaining work on this milestone. Mostly consisted of slight bug fixes and double checking that everything was in place. Then released an updated executable for the game.
 
 _**February 24, 2022**_
 _*******
