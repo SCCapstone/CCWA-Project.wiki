@@ -1,3 +1,20 @@
+Week of February 27th:
+- Fixed some last-minute bugs with characters
+- Added functionality for the player to select and use the warrior class
+- Helped other members fix some additional bugs
+
+Week of February 20th
+- Implemented functionality so the player can play a new game from the victory screen
+- Finished cheat features for the game
+
+Week of February 13th
+- Began implementing functionality so the player can play a new game from the victory screen
+- I had COVID this week so I was unable to contribute as much as in other weeks
+
+Week of February 6th
+- Fixed a bug that allowed the player to move through walls
+- Started working on cheat features to allow the player to progress through the game
+
 Week of January 30th
 - Created the Behavioral Tests folder for the project
 - Wrote a behavioral test for player movement
