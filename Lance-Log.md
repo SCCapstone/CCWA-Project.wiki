@@ -1,5 +1,5 @@
 ### Week ending in 2/27:
-Attended the weekly meeting. Update the achievements page so it correctly loads achievements, changes text, selectss buttons, and changes the color of completed achievements.
+Attended the weekly meeting. Update the achievements page so it correctly loads achievements, changes text, selects buttons, and changes the color of completed achievements. implemented saving of fastest times for easy, medium, hard mode. the user should be able to see their fastest run time on a file from the file select screen. refixed issue #112.
 
 ### Week ending in 2/20:
 Attended the weekly meeting. merged initial clock functionality from clock branch into main, and dealt with a merge conflict. added score to Game Over scene.
