@@ -83,3 +83,6 @@ The days prior to our meeting on the 16th I worked on making an ensnared status 
 
 Feb 20-22, 2022
 Made the poisoned status effect as well as the poison spill trap.
+
+Mar 2, 2022
+We added and divided up the issues for our next milestone.
