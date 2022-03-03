@@ -85,4 +85,4 @@ Feb 20-22, 2022
 Made the poisoned status effect as well as the poison spill trap.
 
 Mar 2, 2022
-We added and divided up the issues for our next milestone.
+We added and divided up the issues for our next release candidate 1 milestone. I assigned myself with the ranged aspect of the mage and the additions to the loss and success screen.
