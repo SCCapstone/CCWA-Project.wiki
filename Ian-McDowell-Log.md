@@ -1,3 +1,7 @@
+## 27 Feb - 5 Mar
+* Cleaned outstanding non-milestone issues that were completed
+* Helped decide on RC1 Milestone Issues
+
 ## 20 - 26 Feb
 * Added run retry functionality
   * If in easy mode with speedrun mode turned off, it will retry with the same seed
