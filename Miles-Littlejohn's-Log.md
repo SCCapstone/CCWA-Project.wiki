@@ -1,3 +1,8 @@
+_**March 2, 2022**_
+_*******
+
+Virtually called to discuss new issues to work on for the month of March.
+
 _**February 27, 2022**_
 _*******
 
