@@ -1,3 +1,7 @@
+Week of March 6th:
+- Deliberated on issues for the Release Candidate 1 milestone
+- Assigned myself to 5 issues for the RC1 milestone
+
 Week of February 27th:
 - Fixed some last-minute bugs with characters
 - Added functionality for the player to select and use the warrior class
