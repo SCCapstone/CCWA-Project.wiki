@@ -1,3 +1,9 @@
+# 13 - 19 Mar
+* Met to discuss any progress/difficulties.
+
+## 6 - 12 Mar
+* Did nothing during Spring Break
+
 ## 27 Feb - 5 Mar
 * Cleaned outstanding non-milestone issues that were completed
 * Helped decide on RC1 Milestone Issues
