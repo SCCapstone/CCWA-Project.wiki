@@ -1,3 +1,9 @@
+_**March 19, 2022**_
+Began progress on issue #178 and also adjusted character hitboxes to make attacking enemies a bit more forgiving for the rogue and warrior classes.
+
+_**March 16, 2022**_
+Had another small virtual meeting after spring break just to check in on everyone's progress if they made any.
+
 _**March 2, 2022**_
 
 Virtually called to discuss new issues to work on for the month of March.
