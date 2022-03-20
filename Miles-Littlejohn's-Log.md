@@ -1,90 +1,69 @@
 _**March 2, 2022**_
-_*******
 
 Virtually called to discuss new issues to work on for the month of March.
 
 _**February 27, 2022**_
-_*******
 
 Started and completed issue #106 with the help of Nick. Met with the group to finish up any remaining work on this milestone. Mostly consisted of slight bug fixes and double checking that everything was in place. Then released an updated executable for the game.
 
 _**February 24, 2022**_
-_*******
 
 Linking the sound controller to the updated character classes.
 
 _**February 23, 2022**_
-_*******
 
 Met for weekly meeting in person. Worked with Lance to help finish up issues with the achievements screens that I didn't catch, and also helped Nick with implementation of some of the status effects in the game. Addressed an issue from back in December with a few character scripts that concerned taking damage so that we can have the warrior character properly working in the game as an option for the player to choose soon. Had to address a couple of merge conflicts on my machine, but overall a decent amount of progress was made. Should be able to wrap up the requirements for this milestone soon.
 
 _**February 21, 2022**_
-_*******
 
 Closed issues 110, 107, and 104. Continuing progress on issues 109 and 108.
 
 _**February 20, 2022**_
-_*******
 
 Researched adjusting master sound for the game. Also completed issue 110 but have yet to push until I can finish issue 107.
 
 _**February 16, 2022**_
-_*******
 
 Worked on issues 110, 109, and 108. Also met for weekly meeting to discuss progress and any problems that may have been arising. Addressed a few merge conflicts with recent commits.
 
 _**February 12, 2022**_
-_*******
 
 Completed and closed issues 118, 102, and 44. Currently working on issue 110 and making the player character slightly bigger.
 
 _**February 10, 2022**_
-_*******
 
 Continued work on issues 118, 102, and 44. Also went and revamped menu button scene navigation for the whole project.
 
 _**February 9, 2022**_
-_*******
 
 Met for our weekly meeting virtually to discuss everyone's progress so far.
 
 _**February 5, 2022**_
-_*******
 
 Began working on issue no. 118, no. 102, and fixing no. 44.
 
 _**February 2, 2022**_
-_*******
-
 Touched basis for how we need to start work on our beta release, as for me personally gonna try to tackle some of the easier bugs by Wednesday of next week
 
 _**January 30, 2022**_
-_*******
-
 Made a branch to test out making unit and behavioral tests for our project. Selected a set of tests and instructions to be uploaded for our deadline
 
 _**January 26, 2022**_
-_*******
-
 Assigned issues to people and got unity testing environment setup. Will each write tests for behavior and unit later.
 
 _**January 19, 2022**_
-_*******_
 
 Met up for our weekly meeting and discussed necessary requirements for our beta release and also looked into getting a tester for our unity project. Moved the issues into the gitHub with their proper milestone tag.
 
 _**December 3, 2021**_
-_*******_
 Met up on the final day to get a LOT of work done. Had to revamp some attributes in all the character scripts. Essentially we've made rogue the character to be used during the demo and had to tune some boss and enemy collision scripts to handle that. Helped out Lance with fixing tutorial screens, settings screens, and transitioning between the screens. Had to fix multiple merge conflicts. Made the demo video.
 
 
 _**December 2, 2021**_
-_*******_
 Completed the health bars for both the boss and enemies. 
 
 
 _**December 1, 2021**_
-_*******_
 Met up for our usual meeting before the proof of concept is due and got a lot of progress done! For me personally, I made both the warrior and rogue scripts give a visual indication of their special modes and I created a unity object to test attacking properly. Turns out, the attacking functions on the characters need a little bit of work, but other than that it calculates the damage and destroys the enemy game object as it's supposed to. Currently working to fix bugs with that and to get the display for enemy health to work. Also got Ian to help with making a health bar and name for the boss enemies.
 
 
@@ -94,27 +73,21 @@ _*******_
 Over the course of the break, I put in a lot of work to finish up attacking as a player character, and adding visual elements to allow the user to see their character's health and stamina. Made prefabs for all of the game objects that involve these elements so that they can easily be loaded when the game is ready to start. Currently working to fill out the rest of the rogue's character scripts concerning shadow and going to start work on displaying enemy and boss health on the gameplay screen.
 
 _**November 24, 2021**_
-_*******_
-
 Added the rogue character scripts.
 
 _**November 22, 2021**_
-_*******_
 
 Added code to fix character animation via the blend tree and figured out why one of my menus wasn't working as intended.
 
 _**November 17, 2021**_
-_*******_
 
 Met up at our weekly meeting to discuss everyone's progress on the project and pull down all of the current progress that we've made. Everyone seems to be making steady progress so far! For the rest of the week I plan to finish up the warrior character and head back to finish the layout of the select a character screen.
 
 _**November 16, 2021**_
-_*******_
 
 Berserk works as intended as well as the foundation for the player attack functionality. Movement also has animations coded to work with them. 
 
 _**November 15, 2021**_
-_*******_
 
 Attempting to fix the player animations and berserk functionality. May add working attack function.
 
