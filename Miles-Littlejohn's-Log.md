@@ -1,3 +1,6 @@
+_**March 20, 2022**_
+Spent today working on the mage script and working partially on issue #173.
+
 _**March 19, 2022**_
 Began progress on issue #178 and also adjusted character hitboxes to make attacking enemies a bit more forgiving for the rogue and warrior classes.
 
@@ -98,102 +101,101 @@ _**November 15, 2021**_
 Attempting to fix the player animations and berserk functionality. May add working attack function.
 
 _**November 14, 2021**_
-_*******_
+
 
 Used assets to make the first warrior player character. Currently have it moving, able to activate berserk mode (even though it's kinda glitched atm), and some animations playing with it. 
 
 _**November 11, 2021**_
-_*******_
+
 
 Made a branch to start adding character scripts and also work on the starting a new run scene. Also found some potential assets to use for the character player models.
 
 _**November 10, 2021**_
-_*******_
+
 
 Had our weekly check-in meeting. Everybody seems to be doing a good job keeping up with their end of things so far. I have the plan to finish up the ending main scenes and find some assets for the characters and perhaps the items that we plan to use.
 
 _**November 4, 2021**_
-_*******_
+
 
 Got most of the layout for the first page of the tutorial screen working.
 
 _**November 3, 2021**_
-_*******_
 
 Today we started coding on our build for the demo. I've started by taking some of the main scenes that will need to be made in order to navigate through our game. Today I finished the main screen and started the tutorial screens.
 
 
 
 _**October 27, 2021**_
-_*******_
+
 
 Today we met and wrote out the Ethical, Legal, and Security issues of our project and added them to our wiki.
 
 _**October 20, 2021**_
-_*******_
+
 
 Today we created our Readme file for our repo and each pushed up our respective parts to the Readme. We left after making sure that everyone had experience with pushing, pulling, and addressing merge conflicts with the repo. A small project was also pushed up to the repo to make sure that we could all work on unity projects from up there. 
 
 _**October 13, 2021**_
-_*******_
+
 
 Today we met and went over the requirements that were approved for our proof of concept that is due in December. I went ahead and marked all of the issues that were approved with a to do tag so that way we can always easily find what we have to do. After that we began putting together UML diagrams to show how we are going to be implementing our systems in the future. We also delegated work to each of the members for when we start development in November. Then we created the architect wiki page in our repo and filled in the information as needed.
 
 _**October 9, 2021**_
-_*******_
+
 
 Finished up my personal research milestone. Added some enemy interactions and got scene transitions working properly. [Research Demo](https://github.com/SCCapstone/research-milestone-MilesL19)
 
 _**October 8, 2021**_
-_*******_
+
 
 Continued to work on my personal research milestone. Finished the main menu coding.
 
 _**October 6, 2021**_
-_*******_
+
 
 Today I worked a bit more on my personal research milestone. I am currently implementing a main menu that will navigate to the play area that I spent time coding earlier. So far, I have gotten the buttons and screen layout completed.
 
 As for our group meeting today, we all continued to discuss our requirements for the project. We managed to finish drafting and ordering our requirements for the project. We have moved them into the github wiki and issues pages. I was primarily responsible for adding the file screen issues, and the Gameplay screen's issues to the wiki. 
 
 _**October 3, 2021**_
-_*******_
+
 
 Spent a bit of time tweaking with movement in VS code and also beginning work to transition between different scenes. Also did some research to attempt to add intellisense to the IDE. Nearly positive that the only way to get intellisense to work with visual studio code for C# unity projects is to just switch over to visual studio. 
 
 _**October 2, 2021**_
-_*******_
+
 
 Continued to work on my personal research in unity. Working with hitbox colliders today and importing assets.
 
 _**October 1, 2021**_
-_*******_
+
 
 Finally got my unity environment setup and working with my GitHub repo after working with it for a handful of hours. I had a bit of trouble getting the GitHub commits to work with the console in Visual Studio, so I am now using git bash to commit everything to my project.
 
 _**September 29, 2021**_
-_*******_
+
 
 Today we worked on brainstorming 86 requirements for our gaming project. We plan to organize and refine them more throughout the week for our next meeting.
 
 _**September 24, 2021**_
-_*******_
+
 
 Uploaded my slides to their wiki pages and filled in the detailed information. Specifically, I worked on the settings screen, and the four gameplay GUI screens.
 
 
 _**September 23, 2021**_
-_*******_
+
 
 Finished adding color to the slides that I worked on.
 
 _**September 22, 2021**_
-_*******_
+
 
 Today we met to finish up the work that we started last Wednesday. I was responsible for making the layouts for the settings page and the various versions of the game guis. We also decided on a color palette for our game and a theme of it. We're deciding to make the setting of the game medieval, so we have a lot browns and earthy colors. We started to run out of time during our meeting, so we all agreed to finish up the coloring of the slides that we worked on before the due date this coming Sunday. I plan to color mine in at some point tomorrow.
 
 _**September 15, 2021**_
-_*******_
+
 
 We began our third meeting by coming together to think of the different user screens we would need to make for our game. We brainstormed some basic ideas that our game would need such as: A main menu screen, pause screen, options screen, file select screen, main gameplay screen, and achievements screen. We decided to prototype the screens by first drawing them on a whiteboard and taking pictures of them so that we could have a reference for when we make them officially. I was responsible for drawing the layouts of:
 * the file select screen 
@@ -203,7 +205,7 @@ We began our third meeting by coming together to think of the different user scr
 Afterwards, we decided to think about which mock-up site we would use to make our beta designs officially before we parted for the night. So far, we have decided to go with Balsamiq Cloud.
 
 _**September 8, 2021**_
-_*******_
+
 
 Our second meeting began with a quick review of our performance of last weeks' tasks. After assessing the grade we earned, we had a quick meeting to decide if we were positive that we wanted to continue with the development of a rouge-like game, since we wanted to be sure that we would all have enough features for all of us to code. After coming to the conclusion that we should be able to come up with enough features that would focus heavily on the coding side of a game such as inventory management, difficulty modes, local co-op, different power-ups, and other ideas as they come along, we got to work planning out our personas and their stories. Our interested clients are a middle aged man who wants to reconnect with his sons, a young middle schooler interested in video gaming via her older brother and gaming club, and a college twitch streamer. After coming up with the stories and personas on a google slide together, we began moving them over to our github. I was responsible for:
 * Filling in most of Jessica's stories, and all of her persona.
@@ -212,7 +214,7 @@ Our second meeting began with a quick review of our performance of last weeks' t
 * Editing the information in the stories page.
 
 _**September 1, 2021**_
-_*******_
+
 
 This is the first day of our development journey. 
 Today we met for the first time to discuss potential ideas for our capstone project and hit the other basic requirements that we need. We've all gathered each other's contact info, and have settled that our team will meet weekly every Wednesday from 8:45 PM to 10:30 PM. I suggested that we make a raspberry pi application thing that would tell how busy an area on campus would be. I also suggested that we make a discord bot that would generate maps for dnd gaming. After much consideration, we have decided to go forth with out capstone project being a rouge-like 2D game that we make using unity. The game will be procedurally generated. 
