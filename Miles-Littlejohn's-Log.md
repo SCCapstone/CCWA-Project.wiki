@@ -1,16 +1,25 @@
+_**March 22, 2022**_
+
+Completed issue #172. Working on shooting functionality for the mage today. May also pick out some new sprites for the mage to differentiate it a bit more from the other two classes, will run this suggestion by the others later on today at the meeting.
+
 _**March 21, 2022**_
-Uploading current changes to hitboxes and completed issues to the github.
+
+Uploading current changes to hitboxes and completed issues to the github. 
 
 _**March 20, 2022**_
+
 Completed issue #173 and fleshed out more of the mage setup, the scripts for the character are nearly done.
 
 _**March 20, 2022**_
+
 Spent today working on the mage script and working partially on issue #173.
 
 _**March 19, 2022**_
+
 Began progress on issue #178 and also adjusted character hitboxes to make attacking enemies a bit more forgiving for the rogue and warrior classes due to feedback due to feedback from the testers.
 
 _**March 16, 2022**_
+
 Had another small virtual meeting after spring break just to check in on everyone's progress if they made any.
 
 _**March 2, 2022**_
