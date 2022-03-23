@@ -1,3 +1,8 @@
+# 20 - 26 Mar
+* Made minimap follow the camera
+* Confirmed that winning a run is recorded in the save file.
+* Added quit game button to the pause menu
+
 # 13 - 19 Mar
 * Met to discuss any progress/difficulties.
 
