@@ -1,3 +1,12 @@
+Week of March 27th:
+- Continued reworking generation of room walls
+
+Week of March 20th:
+- Began reworking the generation of room walls
+
+Week of March 13th:
+- This was the week of Spring Break. I did not work on this project over Spring Break;
+
 Week of March 6th:
 - Deliberated on issues for the Release Candidate 1 milestone
 - Assigned myself to 5 issues for the RC1 milestone
