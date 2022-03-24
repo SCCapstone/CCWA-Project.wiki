@@ -1,6 +1,6 @@
 _**March 22, 2022**_
 
-Completed issue #172. Working on shooting functionality for the mage today. May also pick out some new sprites for the mage to differentiate it a bit more from the other two classes, will run this suggestion by the others later on today at the meeting. Met up for the meeting, closed out issue #172 and helped out Lance with some achievement issues that he was having. Nick is also helping out with the projectile functionality for the mage character, and progress with the other two seems to be coming along.
+Completed issue #178. Working on shooting functionality for the mage today. May also pick out some new sprites for the mage to differentiate it a bit more from the other two classes, will run this suggestion by the others later on today at the meeting. Met up for the meeting, closed out issue #172 and helped out Lance with some achievement issues that he was having. Nick is also helping out with the projectile functionality for the mage character, and progress with the other two seems to be coming along.
 
 _**March 21, 2022**_
 
