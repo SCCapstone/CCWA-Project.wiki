@@ -1,3 +1,7 @@
+_**March 30, 2022**_
+
+Met up for our weekly meeting and got a lot of progress done! I helped Lance out a bit with implementing skin changes for the characters, though he did most of the setup functionality for making sure that they are unlocked via achievement and designing the layout to select the skins. For most of the meeting, I worked with Nick to get projectile functionality for the mage all sorted out and good to go. We currently have bullets working, just need to add hitboxes to them and we should be good. Before the meeting I did some minor adjustments to some internal scripts to make the organization of our project just a bit better.
+
 _**March 22, 2022**_
 
 Completed issue #178. Working on shooting functionality for the mage today. May also pick out some new sprites for the mage to differentiate it a bit more from the other two classes, will run this suggestion by the others later on today at the meeting. Met up for the meeting, closed out issue #172 and helped out Lance with some achievement issues that he was having. Nick is also helping out with the projectile functionality for the mage character, and progress with the other two seems to be coming along.
