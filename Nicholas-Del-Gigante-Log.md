@@ -86,3 +86,9 @@ Made the poisoned status effect as well as the poison spill trap.
 
 Mar 2, 2022
 We added and divided up the issues for our next release candidate 1 milestone. I assigned myself with the ranged aspect of the mage and the additions to the loss and success screen.
+
+Mar 9-23, 2022
+Worked on creating the projectiles while also working with miles to make sure the mage class can shoot them.
+
+Mar 30, 2022
+Was able to make the mage projectile shot and register hit. Me and Miles found a bug where the "wand" of the mage inherited the knife attack class causing a null reference exception.
