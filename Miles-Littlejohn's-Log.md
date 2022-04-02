@@ -1,3 +1,11 @@
+_**April 1, 2022**_
+
+Fixed the tutorial so now that it displays all the necessary information that a player, and currently working to resolve the health bug.
+
+_**March 31, 2022**_
+
+Worked on adjusting the tutorial so that it displays correct information for how to play and what the plot of the story is.
+
 _**March 30, 2022**_
 
 Met up for our weekly meeting and got a lot of progress done! I helped Lance out a bit with implementing skin changes for the characters, though he did most of the setup functionality for making sure that they are unlocked via achievement and designing the layout to select the skins. For most of the meeting, I worked with Nick to get projectile functionality for the mage all sorted out and good to go. We currently have bullets working, just need to add hitboxes to them and we should be good. Before the meeting I did some minor adjustments to some internal scripts to make the organization of our project just a bit better.
