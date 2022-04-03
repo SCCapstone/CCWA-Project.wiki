@@ -1,3 +1,7 @@
+_**April 2, 2022**_
+
+Revamped the UI for health, stamina, and mana. Also found sound effects for the mage attacks, and hooked everything up to the volume control. All of my issues have been completed for this sprint.
+
 _**April 1, 2022**_
 
 Fixed the tutorial so now that it displays all the necessary information that a player, and currently working to resolve the health bug.
