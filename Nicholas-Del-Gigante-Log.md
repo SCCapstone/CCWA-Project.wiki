@@ -92,3 +92,6 @@ Worked on creating the projectiles while also working with miles to make sure th
 
 Mar 30, 2022
 Was able to make the mage projectile shot and register hit. Me and Miles found a bug where the "wand" of the mage inherited the knife attack class causing a null reference exception.
+
+Apr 1, 2022
+Did testing on how to fix the bug of the bird enemies stopping in the middle of the screen after moving toward the center of the screen.
