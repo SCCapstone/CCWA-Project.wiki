@@ -1,5 +1,10 @@
+Week of April 3rd:
+- Continued fixing bugs
+- Added the ability to start a new run from the fail screen
+
 Week of March 27th:
 - Continued reworking generation of room walls
+- Fixed various bugs
 
 Week of March 20th:
 - Began reworking the generation of room walls
