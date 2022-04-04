@@ -2,6 +2,9 @@
 * Implemented unlocking achievements, showing a popup to the player once unlocked.
 * Fixed the saving of achievements, number of runs and wins, and fastest time.
 * Added ability to see achievements from the pause screen.
+* Added current room layout to minimap
+* Fixed Pathfinding
+* Added Release for RC1
 
 ## 20 - 26 Mar
 * Made minimap follow the camera
