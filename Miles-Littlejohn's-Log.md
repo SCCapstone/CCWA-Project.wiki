@@ -1,3 +1,7 @@
+_**April 3, 2022**_
+
+Had to resolve a couple of errors concerned with merging my changes to the repo but ultimately was able to get everything pushed over with the help of Ian. Afterwards, Ian, Lance, Johnathan, and I all met on a call to make sure that the release build was ready. Ended up taking out the time to fix a bug that Nick couldn't figure out on his own. Afterwards we released the build, completing yet another milestone.
+
 _**April 2, 2022**_
 
 Revamped the UI for health, stamina, and mana. Also found sound effects for the mage attacks, and hooked everything up to the volume control. All of my issues have been completed for this sprint.
