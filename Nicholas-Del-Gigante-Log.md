@@ -95,3 +95,6 @@ Was able to make the mage projectile shot and register hit. Me and Miles found a
 
 Apr 1, 2022
 Did testing on how to fix the bug of the bird enemies stopping in the middle of the screen after moving toward the center of the screen.
+
+Apr 6, 2022
+We got together online today due to the storm. We worked on doing the QA for the other teams project. We came up with a google doc to help divide the issues among us. I added one issue onto their teams github to see the format, we plan to add the issues we see in the upcoming days.
