@@ -1,3 +1,9 @@
+### week ending in 3/10:
+
+
+### week ending in 3/3:
+Attended the weekly meeting. Implemented alternate skins unlocked by achievements. Added functionality to select skin in the new run scene, Added constant which contains all unlockable skin colors.
+
 ### Week ending in 2/27:
 Attended the weekly meeting. Update the achievements page so it correctly loads achievements, changes text, selects buttons, and changes the color of completed achievements. implemented saving of fastest times for easy, medium, hard mode. the user should be able to see their fastest run time on a file from the file select screen. refixed issue #112.
 
