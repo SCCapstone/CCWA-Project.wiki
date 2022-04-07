@@ -1,3 +1,7 @@
+_**April 6, 2022**_
+
+Met virtually at our weekly meeting due to severe thunder storms in the area. Launched and began QA testing for the group RubbleRaiders. Their 2d top-down game is very interesting! Found a few bugs with the character creator and gave feedback on how certain aspects of the game don't feel as though they are properly explained to the player. Will continue to play and test their game in the coming days.
+
 _**April 3, 2022**_
 
 Had to resolve a couple of errors concerned with merging my changes to the repo but ultimately was able to get everything pushed over with the help of Ian. Afterwards, Ian, Lance, Johnathan, and I all met on a call to make sure that the release build was ready. Ended up taking out the time to fix a bug that Nick couldn't figure out on his own. Afterwards we released the build, completing yet another milestone.
