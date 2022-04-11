@@ -1,3 +1,7 @@
+## 3 - 9 Apr
+* Got QA group's project running on my computer
+* Did a little bit of testing and created 2 issues with bugs I found
+
 ## 27 Mar - 2 Apr
 * Implemented unlocking achievements, showing a popup to the player once unlocked.
 * Fixed the saving of achievements, number of runs and wins, and fastest time.
