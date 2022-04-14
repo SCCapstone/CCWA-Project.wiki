@@ -1,3 +1,11 @@
+Week of April 17th:
+- Finalized addition of qa issues to RubbleRaiders repository
+- Communicated again with qa members about issues with JDK frameworks
+
+Week of April 10th:
+- Added several qa issues to the RubbleRaiders repository
+- Communicated with qa group about some issues
+
 Week of April 3rd:
 - Continued fixing bugs
 - Added the ability to start a new run from the fail screen
