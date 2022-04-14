@@ -1,3 +1,7 @@
+_**April 13, 2022**_
+
+Met up in person for our weekly meeting. I added three issues to the RubbleRaiders project. Namely: an issue where the character doesn't receive an increase in stats after consuming a strength potion, an inconvenience where you can't see the current gold amount anywhere outside of the store and chest gui, and a bug where you can't take armour from a chest. Everyone else also added their issues to the project as well, and we were able to communicate with the team about the difficulties on getting their project to even run on certain machines. Aside from that, we all developed a plan on how we'll tackle the remaining work on the project for the semester.
+
 _**April 6, 2022**_
 
 Met virtually at our weekly meeting due to severe thunder storms in the area. Launched and began QA testing for the group RubbleRaiders. Their 2d top-down game is very interesting! Found a few bugs with the character creator and gave feedback on how certain aspects of the game don't feel as though they are properly explained to the player. Will continue to play and test their game in the coming days.
