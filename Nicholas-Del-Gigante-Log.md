@@ -98,3 +98,6 @@ Did testing on how to fix the bug of the bird enemies stopping in the middle of 
 
 Apr 6, 2022
 We got together online today due to the storm. We worked on doing the QA for the other teams project. We came up with a google doc to help divide the issues among us. I added one issue onto their teams github to see the format, we plan to add the issues we see in the upcoming days.
+
+Apr 13, 2022
+Got together in person to help each other create the QA issues for their project. I then spent time responding to the comments that were placed by the other team, to better clarify the issues I posted.
