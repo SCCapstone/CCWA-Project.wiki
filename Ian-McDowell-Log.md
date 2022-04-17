@@ -1,3 +1,7 @@
+## 10 - 16 Apr
+* Labeled remaining incoming QA Issues
+* Discussed timeline for getting remaining milestones done in a timely manner
+
 ## 3 - 9 Apr
 * Got QA group's project running on my computer
 * Did a little bit of testing and created 2 issues with bugs I found
