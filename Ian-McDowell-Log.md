@@ -1,3 +1,7 @@
+## 17 - 23 Apr
+* Fixed total time tracking and saving issue
+* Helped set up Github Pages website
+
 ## 10 - 16 Apr
 * Labeled remaining incoming QA Issues
 * Discussed timeline for getting remaining milestones done in a timely manner
