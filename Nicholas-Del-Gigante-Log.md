@@ -101,3 +101,6 @@ We got together online today due to the storm. We worked on doing the QA for the
 
 Apr 13, 2022
 Got together in person to help each other create the QA issues for their project. I then spent time responding to the comments that were placed by the other team, to better clarify the issues I posted.
+
+Apr 20, 2022
+Helped miles with his issues for his, and we worked together with issue #236 as team since he worked on the player and I worked on the enemies.
