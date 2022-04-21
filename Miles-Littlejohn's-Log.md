@@ -1,3 +1,7 @@
+_**April 20, 2022**_
+
+Met in person to work on the website. Mainly Ian and Jonathan worked on getting our website up and running for the milestone while Nick and I fixed one of the bug issues put up during QA testing.
+
 _**April 13, 2022**_
 
 Met up in person for our weekly meeting. I added three issues to the RubbleRaiders project. Namely: an issue where the character doesn't receive an increase in stats after consuming a strength potion, an inconvenience where you can't see the current gold amount anywhere outside of the store and chest gui, and a bug where you can't take armour from a chest. Everyone else also added their issues to the project as well, and we were able to communicate with the team about the difficulties on getting their project to even run on certain machines. Aside from that, we all developed a plan on how we'll tackle the remaining work on the project for the semester.
