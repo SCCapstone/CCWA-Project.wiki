@@ -1,3 +1,7 @@
+## 24 - 25 Apr
+* Wrote many tests for the Floor Generator
+* Organized script for final demo video
+
 ## 17 - 23 Apr
 * Fixed total time tracking and saving issue
 * Helped set up Github Pages website
