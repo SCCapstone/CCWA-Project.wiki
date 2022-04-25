@@ -1,3 +1,13 @@
+Week of April 25th:
+- Fixed a locked door bug
+- Fixed a bug with the east exits
+- Fixed a bug with spawning items, keys, and chests.
+- Wrote several tests, both unit and behavioral.
+
+Week of April 24th:
+- Fixed several bugs related to the room map and enemies.
+- Created the Website
+
 Week of April 17th:
 - Finalized addition of qa issues to RubbleRaiders repository
 - Communicated again with qa members about issues with JDK frameworks
