@@ -1,3 +1,11 @@
+_**April 25, 2022**_
+
+Worked on finishing up the project with the others by fixing the hitbox issue with the enemies. Turns out that gravity was being applied to the hitboxes of weapons which was causing the hitbox to slowly drift away when active, giving the illusion that you couldn't hit enemies after a certain period of time. Aside from that I helped look into writing tests for the code of the project. Finally built and ran the project to put together our final demo video.
+
+_**April 24, 2022**_
+
+Began work fixing on the remaining bug issues that I had assigned to me. Managed to fix issues 238, 228, 223, and 219. Will merge them over when the group meets up tomorrow to finish up the project!
+
 _**April 20, 2022**_
 
 Met in person to work on the website. Mainly Ian and Jonathan worked on getting our website up and running for the milestone while Nick and I fixed one of the bug issues put up during QA testing.
