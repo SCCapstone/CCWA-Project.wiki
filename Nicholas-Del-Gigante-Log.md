@@ -104,3 +104,6 @@ Got together in person to help each other create the QA issues for their project
 
 Apr 20, 2022
 Helped miles with his issues for his, and we worked together with issue #236 as team since he worked on the player and I worked on the enemies.
+
+Apr 25, 2022
+Got together to finish off all of the remaining QA milestones and then together we worked on making the final video.
