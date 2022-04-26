@@ -35,6 +35,8 @@ I did nothing this week
 Attended the weekly meeting, worked with nick to troubleshoot the pathfinding. created gameover screen and wrote the controller script for the screen. made player deaths load failure screen. created the pause screen and controller. made a scenecontroller script to make centralize all of the shared scene management button methods. made the settings screen accessible from the pause menu and the pause menu overlay over the gameplay screen. Fixed issue were user was able to bypass file select screen (main menu -> settings -> tutorial -> new run). added functionality so boss generates in last room of the floor
 
 ### Week ending in 11/28:
+I did nothing this week.
+
 ### Week ending in 11/21:
 Attended the weekly meeting. improved template of settings page. made achievements branch. added a functional achievements page.
 
