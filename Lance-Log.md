@@ -1,9 +1,11 @@
 ### week ending in 3/25:
+used nunit to write unit tests for the scene controller
 
 ### week ending in 3/17:
+added the score to the game over screen. compiled my main visible contributions for the presentation video for the 1.0 release. 
 
 ### week ending in 3/10:
-
+did nothing this week.
 
 ### week ending in 3/3:
 Attended the weekly meeting. Implemented alternate skins unlocked by achievements. Added functionality to select skin in the new run scene, Added constant which contains all unlockable skin colors.
