@@ -1,1 +1,1 @@
-Welcome to the Bootymeat wiki!
+Welcome to the CCWA-Project wiki!
